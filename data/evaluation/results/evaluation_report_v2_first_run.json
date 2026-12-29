@@ -1,0 +1,4327 @@
+{
+  "generated_at": "2026-12-26T16:10:49+00:00",
+  "dataset": "data\\evaluation\\eval_dataset.json",
+  "provenance": "All items were written by the project author against the FICTIONAL sample documents in data/documents/samples/ and the fictional demo student records. They are not collected from real users, and the labels are the author's judgement. Results measured on this set describe this small set only and should not be generalised to real-world traffic.",
+  "quick": false,
+  "language_detection": {
+    "n": 54,
+    "accuracy_percent": 100.0,
+    "per_language": {
+      "en": {
+        "n": 10,
+        "accuracy_percent": 100.0,
+        "base_language_accuracy_percent": 100.0
+      },
+      "te": {
+        "n": 10,
+        "accuracy_percent": 100.0,
+        "base_language_accuracy_percent": 100.0
+      },
+      "hi": {
+        "n": 10,
+        "accuracy_percent": 100.0,
+        "base_language_accuracy_percent": 100.0
+      },
+      "ta": {
+        "n": 10,
+        "accuracy_percent": 100.0,
+        "base_language_accuracy_percent": 100.0
+      },
+      "mixed": {
+        "n": 14,
+        "accuracy_percent": 100.0,
+        "base_language_accuracy_percent": 100.0
+      }
+    },
+    "confusion": {
+      "en": {
+        "en": 10
+      },
+      "te": {
+        "te": 10
+      },
+      "hi": {
+        "hi": 10
+      },
+      "ta": {
+        "ta": 10
+      },
+      "mixed": {
+        "mixed-te": 5,
+        "mixed-hi": 5,
+        "mixed-ta": 4
+      }
+    },
+    "mean_processing_ms": 0.5409,
+    "errors": [],
+    "items": [
+      {
+        "text": "What is the tuition fee for CSE?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 2.59
+      },
+      {
+        "text": "How much hostel fee do I have to pay?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.34
+      },
+      {
+        "text": "When is the last date for the exam fee?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.25
+      },
+      {
+        "text": "Is the caution deposit refundable?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.85,
+        "ms": 0.24
+      },
+      {
+        "text": "Show my payment history",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.18
+      },
+      {
+        "text": "What is the late fee per day?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.81,
+        "ms": 0.33
+      },
+      {
+        "text": "Who is eligible for the merit scholarship?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.81,
+        "ms": 0.33
+      },
+      {
+        "text": "Pending balance for roll number 2300030001",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.31
+      },
+      {
+        "text": "Fee office timings please",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.7,
+        "ms": 0.55
+      },
+      {
+        "text": "transport fee?",
+        "gold": [
+          "en",
+          "en"
+        ],
+        "predicted": [
+          "en",
+          "en"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.6
+      },
+      {
+        "text": "హాస్టల్ ఫీజు ఎంత?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.75
+      },
+      {
+        "text": "నా పిల్లల ఫీజు ఎంత బాకీ ఉంది?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.83
+      },
+      {
+        "text": "ఇప్పటివరకు ఎంత ఫీజు చెల్లించారు?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.92
+      },
+      {
+        "text": "ట్యూషన్ ఫీజు ఎంత?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.44
+      },
+      {
+        "text": "ఫీజు చెల్లించడానికి చివరి తేదీ ఏమిటి?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.59
+      },
+      {
+        "text": "స్కాలర్‌షిప్ కోసం అర్హత ఏమిటి?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.65
+      },
+      {
+        "text": "రీఫండ్ పాలసీ ఏమిటి?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.4
+      },
+      {
+        "text": "పరీక్ష ఫీజు ఎంత?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.38
+      },
+      {
+        "text": "బస్ ఫీజు ఎంత?",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 1.14
+      },
+      {
+        "text": "నా చెల్లింపుల చరిత్ర చూపించు",
+        "gold": [
+          "te",
+          "te"
+        ],
+        "predicted": [
+          "te",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.49
+      },
+      {
+        "text": "मेरे बच्चे की कितनी फीस बाकी है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.53
+      },
+      {
+        "text": "अब तक कितनी फीस जमा हुई है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.45
+      },
+      {
+        "text": "हॉस्टल फीस कितनी है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.39
+      },
+      {
+        "text": "ट्यूशन फीस कितनी है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.64
+      },
+      {
+        "text": "फीस जमा करने की अंतिम तिथि क्या है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.69
+      },
+      {
+        "text": "छात्रवृत्ति के लिए पात्रता क्या है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.51
+      },
+      {
+        "text": "फीस वापसी की नीति क्या है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.42
+      },
+      {
+        "text": "परीक्षा शुल्क कितना है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.43
+      },
+      {
+        "text": "देर से भुगतान पर कितना जुर्माना है?",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.62
+      },
+      {
+        "text": "मेरा भुगतान इतिहास दिखाइए",
+        "gold": [
+          "hi",
+          "hi"
+        ],
+        "predicted": [
+          "hi",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.4
+      },
+      {
+        "text": "என் குழந்தையின் கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.52
+      },
+      {
+        "text": "விடுதி கட்டணம் எவ்வளவு?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.34
+      },
+      {
+        "text": "கல்வி கட்டணம் எவ்வளவு?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.39
+      },
+      {
+        "text": "இதுவரை எவ்வளவு கட்டணம் செலுத்தப்பட்டது?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.61
+      },
+      {
+        "text": "கட்டணம் செலுத்த கடைசி தேதி என்ன?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.39
+      },
+      {
+        "text": "உதவித்தொகைக்கு தகுதி என்ன?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.65
+      },
+      {
+        "text": "கட்டணம் திரும்பப் பெறும் கொள்கை என்ன?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 2.15
+      },
+      {
+        "text": "தேர்வு கட்டணம் எவ்வளவு?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.38
+      },
+      {
+        "text": "பேருந்து கட்டணம் எவ்வளவு?",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.36
+      },
+      {
+        "text": "என் கட்டண வரலாற்றைக் காட்டு",
+        "gold": [
+          "ta",
+          "ta"
+        ],
+        "predicted": [
+          "ta",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.99,
+        "ms": 0.42
+      },
+      {
+        "text": "CSE fee entha?",
+        "gold": [
+          "mixed",
+          "te"
+        ],
+        "predicted": [
+          "mixed",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.52
+      },
+      {
+        "text": "Hostel fee details cheppu.",
+        "gold": [
+          "mixed",
+          "te"
+        ],
+        "predicted": [
+          "mixed",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.69
+      },
+      {
+        "text": "My child fee entha?",
+        "gold": [
+          "mixed",
+          "te"
+        ],
+        "predicted": [
+          "mixed",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.35
+      },
+      {
+        "text": "naa fee entha baaki undi?",
+        "gold": [
+          "mixed",
+          "te"
+        ],
+        "predicted": [
+          "mixed",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.34
+      },
+      {
+        "text": "exam fee last date eppudu?",
+        "gold": [
+          "mixed",
+          "te"
+        ],
+        "predicted": [
+          "mixed",
+          "te"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.35
+      },
+      {
+        "text": "Total fees kitna hai?",
+        "gold": [
+          "mixed",
+          "hi"
+        ],
+        "predicted": [
+          "mixed",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.79,
+        "ms": 0.56
+      },
+      {
+        "text": "First year total fees kitna hai?",
+        "gold": [
+          "mixed",
+          "hi"
+        ],
+        "predicted": [
+          "mixed",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.79,
+        "ms": 0.39
+      },
+      {
+        "text": "hostel fees kitni hai",
+        "gold": [
+          "mixed",
+          "hi"
+        ],
+        "predicted": [
+          "mixed",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.79,
+        "ms": 0.7
+      },
+      {
+        "text": "mera fee kitna baaki hai?",
+        "gold": [
+          "mixed",
+          "hi"
+        ],
+        "predicted": [
+          "mixed",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.95,
+        "ms": 0.38
+      },
+      {
+        "text": "refund kab milega?",
+        "gold": [
+          "mixed",
+          "hi"
+        ],
+        "predicted": [
+          "mixed",
+          "hi"
+        ],
+        "correct": true,
+        "confidence": 0.79,
+        "ms": 0.27
+      },
+      {
+        "text": "Tuition fee evlo?",
+        "gold": [
+          "mixed",
+          "ta"
+        ],
+        "predicted": [
+          "mixed",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.26
+      },
+      {
+        "text": "hostel fee evvalavu?",
+        "gold": [
+          "mixed",
+          "ta"
+        ],
+        "predicted": [
+          "mixed",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.26
+      },
+      {
+        "text": "en fees evlo pending?",
+        "gold": [
+          "mixed",
+          "ta"
+        ],
+        "predicted": [
+          "mixed",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.29
+      },
+      {
+        "text": "bus fee evlo?",
+        "gold": [
+          "mixed",
+          "ta"
+        ],
+        "predicted": [
+          "mixed",
+          "ta"
+        ],
+        "correct": true,
+        "confidence": 0.67,
+        "ms": 0.25
+      }
+    ]
+  },
+  "tokenization": {
+    "entity_preservation_percent": 100.0,
+    "entities_checked": 20,
+    "entity_items": [
+      {
+        "text": "Roll number 2300030001 paid Rs. 20,000 on 12/08/2026",
+        "normalized": "Roll number 2300030001 paid Rs. 20,000 on 12/08/2026",
+        "missing": [],
+        "entities": {
+          "roll": [
+            "2300030001"
+          ],
+          "currency": [
+            "Rs. 20,000"
+          ],
+          "date": [
+            "12/08/2026"
+          ]
+        }
+      },
+      {
+        "text": "CSE semester 3 fee for 2026-2027 is ₹45,000",
+        "normalized": "CSE semester 3 fee for 2026-2027 is ₹45,000",
+        "missing": [],
+        "entities": {
+          "code": [
+            "CSE"
+          ],
+          "number": [
+            "3"
+          ],
+          "year": [
+            "2026-2027"
+          ],
+          "currency": [
+            "₹45,000"
+          ]
+        }
+      },
+      {
+        "text": "parent@2300030002 hostel fee ₹30,000 బాకీ",
+        "normalized": "parent@2300030002 hostel fee ₹30,000 బాకీ",
+        "missing": [],
+        "entities": {
+          "roll": [
+            "2300030002"
+          ],
+          "currency": [
+            "₹30,000"
+          ]
+        }
+      },
+      {
+        "text": "ECE 2nd year fees कितनी है 2026-27",
+        "normalized": "ECE 2nd year fees कितनी है 2026-27",
+        "missing": [],
+        "entities": {
+          "code": [
+            "ECE"
+          ],
+          "year": [
+            "2026-27"
+          ]
+        }
+      },
+      {
+        "text": "Exam fee Rs. 1,500 last date 20 February 2027",
+        "normalized": "Exam fee Rs. 1,500 last date 20 February 2027",
+        "missing": [],
+        "entities": {
+          "currency": [
+            "Rs. 1,500"
+          ],
+          "number": [
+            "20",
+            "2027"
+          ]
+        }
+      },
+      {
+        "text": "MECH tuition ₹75,000 evlo?",
+        "normalized": "MECH tuition ₹75,000 evlo?",
+        "missing": [],
+        "entities": {
+          "code": [
+            "MECH"
+          ],
+          "currency": [
+            "₹75,000"
+          ]
+        }
+      },
+      {
+        "text": "రోల్ నంబర్ 2400030004 కి ఫీజు ₹1,06,000",
+        "normalized": "రోల్ నంబర్ 2400030004 కి ఫీజు ₹1,06,000",
+        "missing": [],
+        "entities": {
+          "roll": [
+            "2400030004"
+          ],
+          "currency": [
+            "₹1,06,000"
+          ]
+        }
+      },
+      {
+        "text": "सेमेस्टर 5 की फीस ₹ 90,000 है",
+        "normalized": "सेमेस्टर 5 की फीस ₹ 90,000 है",
+        "missing": [],
+        "entities": {
+          "number": [
+            "5"
+          ],
+          "currency": [
+            "₹ 90,000"
+          ]
+        }
+      }
+    ],
+    "subword_tokenizer": "bge-m3 (XLM-RoBERTa SentencePiece)",
+    "per_language": {
+      "en": {
+        "mean_word_tokens": 6.7,
+        "mean_subword_fertility": 1.3179,
+        "unk_rate_percent": 0.0
+      },
+      "te": {
+        "mean_word_tokens": 4.7,
+        "mean_subword_fertility": 2.2633,
+        "unk_rate_percent": 0.0
+      },
+      "hi": {
+        "mean_word_tokens": 6.6,
+        "mean_subword_fertility": 1.475,
+        "unk_rate_percent": 0.0
+      },
+      "ta": {
+        "mean_word_tokens": 4.8,
+        "mean_subword_fertility": 1.795,
+        "unk_rate_percent": 0.0
+      },
+      "mixed": {
+        "mean_word_tokens": 4.9286,
+        "mean_subword_fertility": 1.6929,
+        "unk_rate_percent": 0.0
+      }
+    },
+    "examples": {
+      "en": {
+        "text": "What is the tuition fee for CSE?",
+        "word_tokens": [
+          "What",
+          "is",
+          "the",
+          "tuition",
+          "fee",
+          "for",
+          "CSE",
+          "?"
+        ],
+        "subwords": [
+          "▁What",
+          "▁is",
+          "▁the",
+          "▁tui",
+          "tion",
+          "▁fee",
+          "▁for",
+          "▁C",
+          "SE",
+          "?"
+        ]
+      },
+      "te": {
+        "text": "హాస్టల్ ఫీజు ఎంత?",
+        "word_tokens": [
+          "హాస్టల్",
+          "ఫీజు",
+          "ఎంత",
+          "?"
+        ],
+        "subwords": [
+          "▁హా",
+          "స్",
+          "ట",
+          "ల్",
+          "▁",
+          "ఫీ",
+          "జు",
+          "▁ఎంత",
+          "?"
+        ]
+      },
+      "hi": {
+        "text": "मेरे बच्चे की कितनी फीस बाकी है?",
+        "word_tokens": [
+          "मेरे",
+          "बच्चे",
+          "की",
+          "कितनी",
+          "फीस",
+          "बाकी",
+          "है",
+          "?"
+        ],
+        "subwords": [
+          "▁मेरे",
+          "▁बच्चे",
+          "▁की",
+          "▁कितनी",
+          "▁फी",
+          "स",
+          "▁बाकी",
+          "▁है",
+          "?"
+        ]
+      },
+      "ta": {
+        "text": "என் குழந்தையின் கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?",
+        "word_tokens": [
+          "என்",
+          "குழந்தையின்",
+          "கட்டணம்",
+          "எவ்வளவு",
+          "நிலுவையில்",
+          "உள்ளது",
+          "?"
+        ],
+        "subwords": [
+          "▁என்",
+          "▁குழந்தை",
+          "யின்",
+          "▁கட்ட",
+          "ணம்",
+          "▁எவ்வளவு",
+          "▁நில",
+          "ுவ",
+          "ையில்",
+          "▁உள்ளது",
+          "?"
+        ]
+      },
+      "mixed": {
+        "text": "CSE fee entha?",
+        "word_tokens": [
+          "CSE",
+          "fee",
+          "entha",
+          "?"
+        ],
+        "subwords": [
+          "▁C",
+          "SE",
+          "▁fee",
+          "▁en",
+          "tha",
+          "?"
+        ]
+      }
+    }
+  },
+  "embeddings": {
+    "model": {
+      "model_name": "BAAI/bge-m3",
+      "primary_model": "BAAI/bge-m3",
+      "fallback_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "using_fallback": false,
+      "primary_load_error": null,
+      "dimension": 1024,
+      "device": "cpu",
+      "loaded": true,
+      "model_load_seconds": 17.66,
+      "embedding_calls": 1,
+      "embedded_texts": 20,
+      "cache_hits": 0,
+      "note": "BAAI/bge-m3 dense embeddings, L2-normalised; inner product = cosine similarity."
+    },
+    "dimension": 1024,
+    "mean_l2_norm": 1.0,
+    "mean_encode_ms_per_query": 63.8,
+    "cross_lingual_same_meaning": {
+      "Telugu": 0.7904,
+      "Hindi": 0.8608,
+      "Tamil": 0.7906,
+      "Code-mixed": 0.7834
+    },
+    "cross_lingual_same_meaning_overall": 0.8063,
+    "different_meaning_baseline": 0.5712
+  },
+  "retrieval": {
+    "top_k_chunks": 5,
+    "n_document_queries": 24,
+    "precision_at_k": 0.6472,
+    "recall_at_k": 0.9583,
+    "hit_at_1": 1.0,
+    "mrr": 1.0,
+    "n_out_of_scope": 5,
+    "abstention_accuracy_percent": 100.0,
+    "mean_retrieval_ms": 31.6379,
+    "per_language": {
+      "en": {
+        "n": 12,
+        "precision": 0.6722,
+        "recall": 1.0,
+        "hit_at_1": 1.0,
+        "mrr": 1.0
+      },
+      "te": {
+        "n": 3,
+        "precision": 0.6111,
+        "recall": 0.8333,
+        "hit_at_1": 1.0,
+        "mrr": 1.0
+      },
+      "hi": {
+        "n": 3,
+        "precision": 0.5778,
+        "recall": 1.0,
+        "hit_at_1": 1.0,
+        "mrr": 1.0
+      },
+      "ta": {
+        "n": 2,
+        "precision": 0.7,
+        "recall": 0.75,
+        "hit_at_1": 1.0,
+        "mrr": 1.0
+      },
+      "mixed": {
+        "n": 4,
+        "precision": 0.625,
+        "recall": 1.0,
+        "hit_at_1": 1.0,
+        "mrr": 1.0
+      }
+    },
+    "items": [
+      {
+        "id": "E01",
+        "language": "en",
+        "query": "What is the annual tuition fee for CSE?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.7121,
+          0.7085,
+          0.5972
+        ],
+        "ms": 161.1,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E02",
+        "language": "en",
+        "query": "How much is the hostel fee per academic year?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf",
+          "academic_calendar_2026-2027.pdf",
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.7065,
+          0.6354,
+          0.6031
+        ],
+        "ms": 11.4,
+        "precision": 0.4,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E03",
+        "language": "en",
+        "query": "What is the transport fee for the college bus?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6734,
+          0.6181,
+          0.5808
+        ],
+        "ms": 10.6,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E04",
+        "language": "en",
+        "query": "What percentage of tuition is refunded if I withdraw before classes start?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "refund_policy_2026-2027.pdf",
+          "fee_structure_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.7471,
+          0.6826,
+          0.6508
+        ],
+        "ms": 13.8,
+        "precision": 0.5,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E05",
+        "language": "en",
+        "query": "What is the late fee per day for delayed payment?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "payment_guidelines_2026-2027.pdf",
+          "exam_fee_circular_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.631,
+          0.607
+        ],
+        "ms": 12.2,
+        "precision": 0.5,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E06",
+        "language": "en",
+        "query": "What CGPA is required for the merit scholarship?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.7116
+        ],
+        "ms": 11.2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E07",
+        "language": "en",
+        "query": "What is the backlog examination fee per paper?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "exam_fee_circular_2026-2027.pdf",
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6745,
+          0.5169,
+          0.4376
+        ],
+        "ms": 11.9,
+        "precision": 0.5,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E08",
+        "language": "en",
+        "query": "What are the fee office timings?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "payment_guidelines_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.7436,
+          0.6098,
+          0.6061
+        ],
+        "ms": 9.6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E09",
+        "language": "en",
+        "query": "When does the even semester fee payment window open?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "academic_calendar_2026-2027.pdf",
+          "exam_fee_circular_2026-2027.pdf",
+          "payment_guidelines_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6985,
+          0.6681,
+          0.6241
+        ],
+        "ms": 12.3,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E10",
+        "language": "en",
+        "query": "Is the caution deposit refundable?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6421,
+          0.6072,
+          0.5091
+        ],
+        "ms": 11.3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E11",
+        "language": "en",
+        "query": "What is the maximum cash payment accepted at the fee office?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "payment_guidelines_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6779,
+          0.5959,
+          0.5907
+        ],
+        "ms": 13.4,
+        "precision": 0.5,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E12",
+        "language": "en",
+        "query": "What is the family income limit for the means-cum-merit scholarship?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6557
+        ],
+        "ms": 13.2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E13",
+        "language": "te",
+        "query": "హాస్టల్ ఫీజు ఎంత?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "academic_calendar_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.5816,
+          0.5773,
+          0.5224
+        ],
+        "ms": 10.0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E14",
+        "language": "te",
+        "query": "పరీక్ష ఫీజు ఎంత?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "exam_fee_circular_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6105
+        ],
+        "ms": 10.1,
+        "precision": 1.0,
+        "recall": 0.5,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E15",
+        "language": "te",
+        "query": "రీఫండ్ పాలసీ ఏమిటి?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "refund_policy_2026-2027.pdf",
+          "payment_guidelines_2026-2027.pdf",
+          "fee_structure_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.4729,
+          0.4402,
+          0.4399
+        ],
+        "ms": 9.3,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E16",
+        "language": "hi",
+        "query": "हॉस्टल फीस कितनी है?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "academic_calendar_2026-2027.pdf",
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.5874,
+          0.5686,
+          0.5284
+        ],
+        "ms": 9.9,
+        "precision": 0.4,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E17",
+        "language": "hi",
+        "query": "देर से भुगतान पर प्रति दिन कितना लेट फीस है?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "payment_guidelines_2026-2027.pdf",
+          "exam_fee_circular_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.624,
+          0.5937,
+          0.5864
+        ],
+        "ms": 212.4,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E18",
+        "language": "hi",
+        "query": "छात्रवृत्ति के लिए पात्रता क्या है?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6207
+        ],
+        "ms": 238.8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E19",
+        "language": "ta",
+        "query": "விடுதி கட்டணம் எவ்வளவு?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "academic_calendar_2026-2027.pdf",
+          "scholarship_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6175,
+          0.5675,
+          0.5517
+        ],
+        "ms": 9.5,
+        "precision": 0.4,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E20",
+        "language": "ta",
+        "query": "தேர்வு கட்டணம் எவ்வளவு?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "exam_fee_circular_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6092
+        ],
+        "ms": 9.7,
+        "precision": 1.0,
+        "recall": 0.5,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E21",
+        "language": "mixed",
+        "query": "Hostel fee details cheppu.",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "academic_calendar_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.6164,
+          0.6116,
+          0.5669
+        ],
+        "ms": 9.4,
+        "precision": 0.5,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E22",
+        "language": "mixed",
+        "query": "CSE tuition fee entha?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_brochure_2026-2027.pdf",
+          "fee_structure_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.7265,
+          0.7136,
+          0.6243
+        ],
+        "ms": 10.1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E23",
+        "language": "mixed",
+        "query": "late fee per day kitna hai?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "payment_guidelines_2026-2027.pdf",
+          "exam_fee_circular_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.5794,
+          0.5712,
+          0.5143
+        ],
+        "ms": 10.0,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "E24",
+        "language": "mixed",
+        "query": "bus transport fee evlo?",
+        "expected_source": "documents",
+        "retrieved_documents": [
+          "fee_structure_2026-2027.pdf",
+          "fee_brochure_2026-2027.pdf",
+          "refund_policy_2026-2027.pdf"
+        ],
+        "top_scores": [
+          0.5386,
+          0.5234,
+          0.4954
+        ],
+        "ms": 9.7,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "hit_at_1": true,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "id": "N01",
+        "language": "en",
+        "query": "What is the fee for the MBA program?",
+        "expected_source": "not_found",
+        "retrieved_documents": [],
+        "top_scores": [],
+        "ms": 17.3,
+        "abstained": true
+      },
+      {
+        "id": "N02",
+        "language": "en",
+        "query": "Does the college offer a sports quota fee concession?",
+        "expected_source": "not_found",
+        "retrieved_documents": [],
+        "top_scores": [],
+        "ms": 11.6,
+        "abstained": true
+      },
+      {
+        "id": "N03",
+        "language": "en",
+        "query": "What is the fee for the PhD program in physics?",
+        "expected_source": "not_found",
+        "retrieved_documents": [],
+        "top_scores": [],
+        "ms": 17.9,
+        "abstained": true
+      },
+      {
+        "id": "N04",
+        "language": "en",
+        "query": "What is the parking fee for cars on campus?",
+        "expected_source": "not_found",
+        "retrieved_documents": [],
+        "top_scores": [],
+        "ms": 10.2,
+        "abstained": true
+      },
+      {
+        "id": "N05",
+        "language": "hi",
+        "query": "एमबीए की फीस कितनी है?",
+        "expected_source": "not_found",
+        "retrieved_documents": [],
+        "top_scores": [],
+        "ms": 19.6,
+        "abstained": true
+      }
+    ]
+  },
+  "end_to_end": {
+    "n": 36,
+    "note": "Fee-amount questions (tuition/hostel/transport/exam) asked by a logged-in student may be answered from that student's own fee record or from the documents; both are accepted.",
+    "generator": "extractive_fallback",
+    "source_accuracy_percent": 100.0,
+    "fact_relevance_percent": 96.8,
+    "groundedness_percent": 100.0,
+    "per_language_source_accuracy": {
+      "en": 100.0,
+      "te": 100.0,
+      "hi": 100.0,
+      "ta": 100.0,
+      "mixed": 100.0
+    },
+    "per_language_fact_relevance": {
+      "en": 92.9,
+      "te": 100.0,
+      "hi": 100.0,
+      "ta": 100.0,
+      "mixed": 100.0
+    },
+    "latency_ms": {
+      "mean": 17.6472,
+      "median": 11.649999999999999,
+      "p95": 29.1,
+      "max": 62.8
+    },
+    "items": [
+      {
+        "id": "E01",
+        "language": "en",
+        "query": "What is the annual tuition fee for CSE?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "90000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 12.6,
+        "answer_preview": "Direct answer: The Tuition fee recorded for this student is ₹90,000.00: ₹90,000.00 paid and ₹0.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹40"
+      },
+      {
+        "id": "E02",
+        "language": "en",
+        "query": "How much is the hostel fee per academic year?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "30000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 9.8,
+        "answer_preview": "Direct answer: The Hostel fee recorded for this student is ₹30,000.00: ₹15,000.00 paid and ₹15,000.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance:"
+      },
+      {
+        "id": "E03",
+        "language": "en",
+        "query": "What is the transport fee for the college bus?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "12000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 9.8,
+        "answer_preview": "Direct answer: The Transport fee recorded for this student is ₹12,000.00: ₹0.00 paid and ₹12,000.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹"
+      },
+      {
+        "id": "E04",
+        "language": "en",
+        "query": "What percentage of tuition is refunded if I withdraw before classes start?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "90"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 29.1,
+        "answer_preview": "Direct answer: Fee after Admission Cancellation If a student withdraws before the commencement of classes, 90 percent of the tuition fee paid is refunded after deducting the non-refundable admission fee. If the written withdrawal request is"
+      },
+      {
+        "id": "E05",
+        "language": "en",
+        "query": "What is the late fee per day for delayed payment?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "50"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 27.6,
+        "answer_preview": "Direct answer: A late fee of Rs. 50 per day is charged after a fee deadline, up to a maximum of Rs. 2,000 per fee category. Late fee once paid is not refundable.\nFee details:\n- No payment is accepted after the 7-day late window. Hall ticket"
+      },
+      {
+        "id": "E06",
+        "language": "en",
+        "query": "What CGPA is required for the merit scholarship?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "9.0"
+        ],
+        "facts_present": false,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 21.7,
+        "answer_preview": "Direct answer: The merit scholarship applies only to tuition fee and not to hostel, transport, examination or library fees. Means-cum-Merit Scholarship A means-cum-merit scholarship provides a 50 percent waiver on the annual tuition fee onl"
+      },
+      {
+        "id": "E07",
+        "language": "en",
+        "query": "What is the backlog examination fee per paper?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "300"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 9.0,
+        "answer_preview": "Direct answer: The Examination fee recorded for this student is ₹3,000.00: ₹3,000.00 paid and ₹0.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹"
+      },
+      {
+        "id": "E08",
+        "language": "en",
+        "query": "What are the fee office timings?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "9:30"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 21.5,
+        "answer_preview": "Direct answer: The fee office is open from 9:30 AM to 4:00 PM on Monday to Friday, except on public holidays. The fee office is located in Administrative Block, Room 102.\nFee details:\n- For payment or receipt problems email fee.office@demo."
+      },
+      {
+        "id": "E09",
+        "language": "en",
+        "query": "When does the even semester fee payment window open?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "1 January 2027"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 25.9,
+        "answer_preview": "Direct answer: The even semester fee payment window is from 1 January 2027 to 10 January 2027. Hostel and transport fees are due on the same dates as the tuition fee.\nFee details:\n- The odd semester fee payment window is from 20 July 2026 t"
+      },
+      {
+        "id": "E10",
+        "language": "en",
+        "query": "Is the caution deposit refundable?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "5000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 23.5,
+        "answer_preview": "Direct answer: The caution deposit is Rs. 5,000, payable once at admission and refundable when the student leaves the institute. The caution deposit is refunded within 30 days after the no-dues clearance process is completed.\nFee details:\n-"
+      },
+      {
+        "id": "E11",
+        "language": "en",
+        "query": "What is the maximum cash payment accepted at the fee office?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "10000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 25.4,
+        "answer_preview": "Direct answer: Cash payments above Rs. 10,000 are not accepted at the fee office. Cheques and demand drafts must be drawn in favour of Demo Institute of Technology and must include the student roll number on the reverse.\nFee details:\n- A fe"
+      },
+      {
+        "id": "E12",
+        "language": "en",
+        "query": "What is the family income limit for the means-cum-merit scholarship?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "350000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 23.8,
+        "answer_preview": "Direct answer: Means-cum-Merit Scholarship A means-cum-merit scholarship provides a 50 percent waiver on the annual tuition fee only. Eligibility requires total annual family income of Rs. 3,50,000 or less and at least 75 percent attendance"
+      },
+      {
+        "id": "E13",
+        "language": "te",
+        "query": "హాస్టల్ ఫీజు ఎంత?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "30000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 8.5,
+        "answer_preview": "నేరుగా సమాధానం: ఈ విద్యార్థికి హాస్టల్ ఫీజు ₹30,000.00 నమోదు కాగా, ₹15,000.00 చెల్లించారు మరియు ₹15,000.00 బాకీ ఉంది.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మ"
+      },
+      {
+        "id": "E14",
+        "language": "te",
+        "query": "పరీక్ష ఫీజు ఎంత?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "1500"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 9.3,
+        "answer_preview": "నేరుగా సమాధానం: ఈ విద్యార్థికి పరీక్షల ఫీజు ₹3,000.00 నమోదు కాగా, ₹3,000.00 చెల్లించారు మరియు ₹0.00 బాకీ ఉంది.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మొత్తం: "
+      },
+      {
+        "id": "E15",
+        "language": "te",
+        "query": "రీఫండ్ పాలసీ ఏమిటి?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "refund"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 19.8,
+        "answer_preview": "నేరుగా సమాధానం: This refund policy applies to students who withdraw from the institute or cancel their admission. It covers tuition fee, hostel fee, transport fee and caution deposit.\nగ్రౌండెడ్ ఎక్స్‌ట్రాక్టివ్ మోడ్ (Gemini API కీ సెట్ చేయల"
+      },
+      {
+        "id": "E16",
+        "language": "hi",
+        "query": "हॉस्टल फीस कितनी है?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "30000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 8.2,
+        "answer_preview": "सीधा उत्तर: इस छात्र के लिए हॉस्टल शुल्क ₹30,000.00 दर्ज है: ₹15,000.00 जमा और ₹15,000.00 बाकी है।\nशुल्क विवरण:\nछात्र: Ananya Sharma (2300030001)\nकुल फीस: ₹1,48,000.00\nकुल जमा राशि: ₹1,08,000.00\nबकाया राशि: ₹40,000.00\nभुगतान की स्थिति: आंशि"
+      },
+      {
+        "id": "E17",
+        "language": "hi",
+        "query": "देर से भुगतान पर प्रति दिन कितना लेट फीस है?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "50"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 24.7,
+        "answer_preview": "सीधा उत्तर: A late fee of Rs. 50 per day is charged after a fee deadline, up to a maximum of Rs. 2,000 per fee category. Late fee once paid is not refundable.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemini API कुंजी सेट नहीं है): नीचे दिया गया अंश प्र"
+      },
+      {
+        "id": "E18",
+        "language": "hi",
+        "query": "छात्रवृत्ति के लिए पात्रता क्या है?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "9.0"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 22.4,
+        "answer_preview": "सीधा उत्तर: A merit scholarship provides a 25 percent waiver on the annual tuition fee only. Eligibility requires a CGPA of 9.0 or above in the previous academic year and at least 75 percent attendance.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemini A"
+      },
+      {
+        "id": "E19",
+        "language": "ta",
+        "query": "விடுதி கட்டணம் எவ்வளவு?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "30000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "ta",
+        "response_ms": 10.0,
+        "answer_preview": "நேரடி பதில்: இந்த மாணவருக்கு விடுதிக் கட்டணம் ₹30,000.00 பதிவாகியுள்ளது: ₹15,000.00 செலுத்தப்பட்டு ₹15,000.00 நிலுவையில் உள்ளது.\nகட்டண விவரங்கள்:\nமாணவர்: Ananya Sharma (2300030001)\nமொத்தக் கட்டணம்: ₹1,48,000.00\nசெலுத்திய மொத்தத் தொகை: ₹1,08"
+      },
+      {
+        "id": "E20",
+        "language": "ta",
+        "query": "தேர்வு கட்டணம் எவ்வளவு?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "1500"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "ta",
+        "response_ms": 8.2,
+        "answer_preview": "நேரடி பதில்: இந்த மாணவருக்கு தேர்வுக் கட்டணம் ₹3,000.00 பதிவாகியுள்ளது: ₹3,000.00 செலுத்தப்பட்டு ₹0.00 நிலுவையில் உள்ளது.\nகட்டண விவரங்கள்:\nமாணவர்: Ananya Sharma (2300030001)\nமொத்தக் கட்டணம்: ₹1,48,000.00\nசெலுத்திய மொத்தத் தொகை: ₹1,08,000.00"
+      },
+      {
+        "id": "E21",
+        "language": "mixed",
+        "query": "Hostel fee details cheppu.",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "30000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 9.3,
+        "answer_preview": "నేరుగా సమాధానం: ఈ విద్యార్థికి హాస్టల్ ఫీజు ₹30,000.00 నమోదు కాగా, ₹15,000.00 చెల్లించారు మరియు ₹15,000.00 బాకీ ఉంది.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మ"
+      },
+      {
+        "id": "E22",
+        "language": "mixed",
+        "query": "CSE tuition fee entha?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "90000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 8.4,
+        "answer_preview": "నేరుగా సమాధానం: ఈ విద్యార్థికి ట్యూషన్ ఫీజు ₹90,000.00 నమోదు కాగా, ₹90,000.00 చెల్లించారు మరియు ₹0.00 బాకీ ఉంది.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మొత్తం"
+      },
+      {
+        "id": "E23",
+        "language": "mixed",
+        "query": "late fee per day kitna hai?",
+        "expected_source": "documents",
+        "used_source": "documents",
+        "source_correct": true,
+        "expected_facts": [
+          "50"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 23.0,
+        "answer_preview": "सीधा उत्तर: A late fee of Rs. 50 per day is charged after a fee deadline, up to a maximum of Rs. 2,000 per fee category. Late fee once paid is not refundable.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemini API कुंजी सेट नहीं है): नीचे दिया गया अंश प्र"
+      },
+      {
+        "id": "E24",
+        "language": "mixed",
+        "query": "bus transport fee evlo?",
+        "expected_source": "documents/records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "12000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 7.5,
+        "answer_preview": "Direct answer: The Transport fee recorded for this student is ₹12,000.00: ₹0.00 paid and ₹12,000.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹"
+      },
+      {
+        "id": "R01",
+        "language": "en",
+        "query": "How much fee is pending?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "40000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 8.5,
+        "answer_preview": "Direct answer: The outstanding fee balance is ₹40,000.00.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹40,000.00\nPayment status: Partially paid\nDue date: "
+      },
+      {
+        "id": "R02",
+        "language": "en",
+        "query": "How much have I paid so far?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "108000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 7.7,
+        "answer_preview": "Direct answer: The total fee paid so far is ₹1,08,000.00.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹40,000.00\nPayment status: Partially paid\nDue date: "
+      },
+      {
+        "id": "R03",
+        "language": "te",
+        "query": "నా ఫీజు ఎంత బాకీ ఉంది?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "40000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 10.7,
+        "answer_preview": "నేరుగా సమాధానం: బాకీ ఉన్న ఫీజు ₹40,000.00.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మొత్తం: ₹40,000.00\nచెల్లింపు స్థితి: పాక్షికంగా చెల్లించబడింది\nచివరి తేదీ: 1"
+      },
+      {
+        "id": "R04",
+        "language": "hi",
+        "query": "मेरी कितनी फीस बाकी है?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "40000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 8.6,
+        "answer_preview": "सीधा उत्तर: बकाया शुल्क ₹40,000.00 है।\nशुल्क विवरण:\nछात्र: Ananya Sharma (2300030001)\nकुल फीस: ₹1,48,000.00\nकुल जमा राशि: ₹1,08,000.00\nबकाया राशि: ₹40,000.00\nभुगतान की स्थिति: आंशिक भुगतान\nअंतिम तारीख: 15 Jan 2027 (हॉस्टल शुल्क - ₹15,000.00"
+      },
+      {
+        "id": "R05",
+        "language": "ta",
+        "query": "என் கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "40000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "ta",
+        "response_ms": 8.2,
+        "answer_preview": "நேரடி பதில்: நிலுவைக் கட்டணம் ₹40,000.00 ஆகும்.\nகட்டண விவரங்கள்:\nமாணவர்: Ananya Sharma (2300030001)\nமொத்தக் கட்டணம்: ₹1,48,000.00\nசெலுத்திய மொத்தத் தொகை: ₹1,08,000.00\nநிலுவைத் தொகை: ₹40,000.00\nசெலுத்தும் நிலை: பகுதியாகச் செலுத்தப்பட்டது\nகடை"
+      },
+      {
+        "id": "R06",
+        "language": "mixed",
+        "query": "naa fee entha baaki undi?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "40000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "te",
+        "response_ms": 9.0,
+        "answer_preview": "నేరుగా సమాధానం: బాకీ ఉన్న ఫీజు ₹40,000.00.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మొత్తం: ₹40,000.00\nచెల్లింపు స్థితి: పాక్షికంగా చెల్లించబడింది\nచివరి తేదీ: 1"
+      },
+      {
+        "id": "R07",
+        "language": "mixed",
+        "query": "mera total fee kitna hai?",
+        "expected_source": "records",
+        "used_source": "records",
+        "source_correct": true,
+        "expected_facts": [
+          "148000"
+        ],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 8.2,
+        "answer_preview": "सीधा उत्तर: इस छात्र के लिए दर्ज कुल शुल्क ₹1,48,000.00 है।\nशुल्क विवरण:\nछात्र: Ananya Sharma (2300030001)\nकुल फीस: ₹1,48,000.00\nकुल जमा राशि: ₹1,08,000.00\nबकाया राशि: ₹40,000.00\nभुगतान की स्थिति: आंशिक भुगतान\nअंतिम तारीख: 15 Jan 2027 (हॉस्"
+      },
+      {
+        "id": "N01",
+        "language": "en",
+        "query": "What is the fee for the MBA program?",
+        "expected_source": "not_found",
+        "used_source": "not_found",
+        "source_correct": true,
+        "expected_facts": [],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 28.3,
+        "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+      },
+      {
+        "id": "N02",
+        "language": "en",
+        "query": "Does the college offer a sports quota fee concession?",
+        "expected_source": "not_found",
+        "used_source": "not_found",
+        "source_correct": true,
+        "expected_facts": [],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 23.8,
+        "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+      },
+      {
+        "id": "N03",
+        "language": "en",
+        "query": "What is the fee for the PhD program in physics?",
+        "expected_source": "not_found",
+        "used_source": "not_found",
+        "source_correct": true,
+        "expected_facts": [],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 35.8,
+        "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+      },
+      {
+        "id": "N04",
+        "language": "en",
+        "query": "What is the parking fee for cars on campus?",
+        "expected_source": "not_found",
+        "used_source": "not_found",
+        "source_correct": true,
+        "expected_facts": [],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "en",
+        "response_ms": 24.7,
+        "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+      },
+      {
+        "id": "N05",
+        "language": "hi",
+        "query": "एमबीए की फीस कितनी है?",
+        "expected_source": "not_found",
+        "used_source": "not_found",
+        "source_correct": true,
+        "expected_facts": [],
+        "facts_present": true,
+        "grounded": true,
+        "unsupported_numbers": [],
+        "provider": "extractive_fallback",
+        "response_language": "hi",
+        "response_ms": 62.8,
+        "answer_preview": "उपलब्ध शुल्क दस्तावेज़ों में मुझे यह जानकारी नहीं मिली। कृपया कॉलेज प्रशासन से संपर्क करें।"
+      }
+    ]
+  },
+  "heldout": {
+    "note": "Held-out v2. Written after the v1-based fixes and evaluated once without further tuning. Use this as the unbiased estimate.",
+    "frozen_at": "2026-12-26",
+    "language_detection": {
+      "n": 14,
+      "accuracy_percent": 92.9,
+      "per_language": {
+        "en": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "te": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "hi": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "ta": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "mixed": {
+          "n": 6,
+          "accuracy_percent": 83.3,
+          "base_language_accuracy_percent": 83.3
+        }
+      },
+      "confusion": {
+        "en": {
+          "en": 2
+        },
+        "te": {
+          "te": 2
+        },
+        "hi": {
+          "hi": 2
+        },
+        "ta": {
+          "ta": 2
+        },
+        "mixed": {
+          "mixed-te": 2,
+          "mixed-hi": 2,
+          "en": 1,
+          "mixed-ta": 1
+        }
+      },
+      "mean_processing_ms": 1.7971,
+      "errors": [
+        {
+          "text": "scholarship last date eppo?",
+          "gold": [
+            "mixed",
+            "ta"
+          ],
+          "predicted": [
+            "en",
+            "en"
+          ],
+          "correct": false,
+          "confidence": 0.85,
+          "ms": 0.79
+        }
+      ],
+      "items": [
+        {
+          "text": "Where is the fee office located?",
+          "gold": [
+            "en",
+            "en"
+          ],
+          "predicted": [
+            "en",
+            "en"
+          ],
+          "correct": true,
+          "confidence": 0.78,
+          "ms": 1.01
+        },
+        {
+          "text": "Is the exam fee refundable?",
+          "gold": [
+            "en",
+            "en"
+          ],
+          "predicted": [
+            "en",
+            "en"
+          ],
+          "correct": true,
+          "confidence": 0.85,
+          "ms": 0.77
+        },
+        {
+          "text": "సప్లిమెంటరీ పరీక్ష ఫీజు ఎంత?",
+          "gold": [
+            "te",
+            "te"
+          ],
+          "predicted": [
+            "te",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 2.12
+        },
+        {
+          "text": "హాస్టల్ ఫీజు రీఫండ్ ఎలా ఇస్తారు?",
+          "gold": [
+            "te",
+            "te"
+          ],
+          "predicted": [
+            "te",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 1.97
+        },
+        {
+          "text": "बैंक चालान से भुगतान कितने दिन में जमा होता है?",
+          "gold": [
+            "hi",
+            "hi"
+          ],
+          "predicted": [
+            "hi",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 2.82
+        },
+        {
+          "text": "क्या एक साथ दो छात्रवृत्ति मिल सकती हैं?",
+          "gold": [
+            "hi",
+            "hi"
+          ],
+          "predicted": [
+            "hi",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 2.13
+        },
+        {
+          "text": "தேர்வு முடிவுகள் எப்போது வெளியிடப்படும்?",
+          "gold": [
+            "ta",
+            "ta"
+          ],
+          "predicted": [
+            "ta",
+            "ta"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 1.99
+        },
+        {
+          "text": "சேர்க்கை கட்டணம் திரும்ப கிடைக்குமா?",
+          "gold": [
+            "ta",
+            "ta"
+          ],
+          "predicted": [
+            "ta",
+            "ta"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 1.78
+        },
+        {
+          "text": "hostel refund ela istaru?",
+          "gold": [
+            "mixed",
+            "te"
+          ],
+          "predicted": [
+            "mixed",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 1.94
+        },
+        {
+          "text": "supplementary exam fee kitni lagegi?",
+          "gold": [
+            "mixed",
+            "hi"
+          ],
+          "predicted": [
+            "mixed",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 2.11
+        },
+        {
+          "text": "scholarship last date eppo?",
+          "gold": [
+            "mixed",
+            "ta"
+          ],
+          "predicted": [
+            "en",
+            "en"
+          ],
+          "correct": false,
+          "confidence": 0.85,
+          "ms": 0.79
+        },
+        {
+          "text": "fee office enga irukku?",
+          "gold": [
+            "mixed",
+            "ta"
+          ],
+          "predicted": [
+            "mixed",
+            "ta"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 1.48
+        },
+        {
+          "text": "income certificate kavala scholarship ki?",
+          "gold": [
+            "mixed",
+            "te"
+          ],
+          "predicted": [
+            "mixed",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.75,
+          "ms": 2.38
+        },
+        {
+          "text": "bus pass refund milega kya?",
+          "gold": [
+            "mixed",
+            "hi"
+          ],
+          "predicted": [
+            "mixed",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 1.87
+        }
+      ]
+    },
+    "retrieval": {
+      "top_k_chunks": 5,
+      "n_document_queries": 15,
+      "precision_at_k": 0.6056,
+      "recall_at_k": 0.9667,
+      "hit_at_1": 0.9333,
+      "mrr": 0.9667,
+      "n_out_of_scope": 3,
+      "abstention_accuracy_percent": 100.0,
+      "mean_retrieval_ms": 354.0167,
+      "per_language": {
+        "en": {
+          "n": 6,
+          "precision": 0.75,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "te": {
+          "n": 2,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "hi": {
+          "n": 2,
+          "precision": 0.375,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "ta": {
+          "n": 1,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "mixed": {
+          "n": 4,
+          "precision": 0.5417,
+          "recall": 0.875,
+          "hit_at_1": 0.75,
+          "mrr": 0.875
+        }
+      },
+      "items": [
+        {
+          "id": "V01",
+          "language": "en",
+          "query": "Where is the fee office located?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "payment_guidelines_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf",
+            "refund_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.656,
+            0.535,
+            0.5073
+          ],
+          "ms": 341.5,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V02",
+          "language": "en",
+          "query": "What is the supplementary examination fee?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "exam_fee_circular_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.7309,
+            0.684
+          ],
+          "ms": 341.8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V03",
+          "language": "en",
+          "query": "Is the examination fee refundable?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "refund_policy_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf",
+            "exam_fee_circular_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.7104,
+            0.6812,
+            0.6563
+          ],
+          "ms": 305.2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V04",
+          "language": "en",
+          "query": "How many days does it take for a bank challan payment to be credited?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "payment_guidelines_2026-2027.pdf",
+            "refund_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6607,
+            0.5959,
+            0.4888
+          ],
+          "ms": 378.3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V05",
+          "language": "en",
+          "query": "Can a student hold two scholarships at the same time?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "scholarship_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6243,
+            0.6,
+            0.5863
+          ],
+          "ms": 370.1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V06",
+          "language": "en",
+          "query": "When are odd semester results published?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "academic_calendar_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6622,
+            0.6133
+          ],
+          "ms": 346.5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V07",
+          "language": "te",
+          "query": "సప్లిమెంటరీ పరీక్ష ఫీజు ఎంత?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "exam_fee_circular_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6517
+          ],
+          "ms": 470.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V08",
+          "language": "te",
+          "query": "హాస్టల్ ఫీజు రీఫండ్ ఎలా ఇస్తారు?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "refund_policy_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf",
+            "fee_brochure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6159,
+            0.5544,
+            0.4437
+          ],
+          "ms": 518.7,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V09",
+          "language": "hi",
+          "query": "बैंक चालान से भुगतान कितने दिन में जमा होता है?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "payment_guidelines_2026-2027.pdf",
+            "refund_policy_2026-2027.pdf",
+            "exam_fee_circular_2026-2027.pdf",
+            "academic_calendar_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.5872,
+            0.5747,
+            0.4811
+          ],
+          "ms": 429.8,
+          "precision": 0.25,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V10",
+          "language": "hi",
+          "query": "क्या एक साथ दो छात्रवृत्ति मिल सकती हैं?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "scholarship_policy_2026-2027.pdf",
+            "academic_calendar_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.5836,
+            0.5666,
+            0.5511
+          ],
+          "ms": 407.6,
+          "precision": 0.5,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V11",
+          "language": "ta",
+          "query": "சேர்க்கை கட்டணம் திரும்ப கிடைக்குமா?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "refund_policy_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf",
+            "fee_brochure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6476,
+            0.6419,
+            0.6401
+          ],
+          "ms": 345.1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V12",
+          "language": "mixed",
+          "query": "supplementary exam fee kitni lagegi?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "exam_fee_circular_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6288,
+            0.5943
+          ],
+          "ms": 291.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V13",
+          "language": "mixed",
+          "query": "scholarship last date eppo?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "exam_fee_circular_2026-2027.pdf",
+            "academic_calendar_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.5147,
+            0.5044
+          ],
+          "ms": 255.2,
+          "precision": 0.5,
+          "recall": 0.5,
+          "hit_at_1": false,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "V14",
+          "language": "mixed",
+          "query": "fee office enga irukku?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "payment_guidelines_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf",
+            "refund_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6463,
+            0.5262,
+            0.5231
+          ],
+          "ms": 233.5,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "V17",
+          "language": "en",
+          "query": "What is the MBBS course fee?",
+          "expected_source": "not_found",
+          "retrieved_documents": [],
+          "top_scores": [],
+          "ms": 272.3,
+          "abstained": true
+        },
+        {
+          "id": "V18",
+          "language": "en",
+          "query": "How much does a meal cost in the canteen?",
+          "expected_source": "not_found",
+          "retrieved_documents": [],
+          "top_scores": [],
+          "ms": 285.1,
+          "abstained": true
+        },
+        {
+          "id": "V19",
+          "language": "hi",
+          "query": "यूनिफॉर्म की फीस कितनी है?",
+          "expected_source": "not_found",
+          "retrieved_documents": [],
+          "top_scores": [],
+          "ms": 385.4,
+          "abstained": true
+        },
+        {
+          "id": "V20",
+          "language": "mixed",
+          "query": "bus pass refund milega kya?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "refund_policy_2026-2027.pdf",
+            "fee_brochure_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6466,
+            0.5855,
+            0.4676
+          ],
+          "ms": 394.3,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        }
+      ]
+    },
+    "end_to_end": {
+      "n": 20,
+      "note": "Fee-amount questions (tuition/hostel/transport/exam) asked by a logged-in student may be answered from that student's own fee record or from the documents; both are accepted.",
+      "generator": "extractive_fallback",
+      "source_accuracy_percent": 85.0,
+      "fact_relevance_percent": 94.1,
+      "groundedness_percent": 100.0,
+      "per_language_source_accuracy": {
+        "en": 88.9,
+        "te": 50.0,
+        "hi": 100.0,
+        "ta": 100.0,
+        "mixed": 75.0
+      },
+      "per_language_fact_relevance": {
+        "en": 100.0,
+        "te": 100.0,
+        "hi": 50.0,
+        "ta": 100.0,
+        "mixed": 100.0
+      },
+      "latency_ms": {
+        "mean": 28.735,
+        "median": 27.799999999999997,
+        "p95": 59.9,
+        "max": 66.0
+      },
+      "items": [
+        {
+          "id": "V01",
+          "language": "en",
+          "query": "Where is the fee office located?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "Room 102"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 26.9,
+          "answer_preview": "Direct answer: The fee office is located in Administrative Block, Room 102. Students may pay fees at the fee office by cash up to Rs. 10,000, by cheque, by demand draft, by debit card or by credit card.\nFee details:\n- For payment or receipt"
+        },
+        {
+          "id": "V02",
+          "language": "en",
+          "query": "What is the supplementary examination fee?",
+          "expected_source": "documents",
+          "used_source": "records",
+          "source_correct": false,
+          "expected_facts": [
+            "1500"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 10.3,
+          "answer_preview": "Direct answer: The Examination fee recorded for this student is ₹3,000.00: ₹3,000.00 paid and ₹0.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹"
+        },
+        {
+          "id": "V03",
+          "language": "en",
+          "query": "Is the examination fee refundable?",
+          "expected_source": "documents",
+          "used_source": "records_and_documents",
+          "source_correct": true,
+          "expected_facts": [
+            "non-refundable"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 28.8,
+          "answer_preview": "Direct answer: The Examination fee recorded for this student is ₹3,000.00: ₹3,000.00 paid and ₹0.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹"
+        },
+        {
+          "id": "V04",
+          "language": "en",
+          "query": "How many days does it take for a bank challan payment to be credited?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "3 working days"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 34.2,
+          "answer_preview": "Direct answer: Approved bank challan payments are credited to the student fee record within 3 working days after bank realisation. For payment or receipt problems email fee.office@demo.feeassistant.local or call the fee office helpdesk at +"
+        },
+        {
+          "id": "V05",
+          "language": "en",
+          "query": "Can a student hold two scholarships at the same time?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "one scholarship"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 33.5,
+          "answer_preview": "Direct answer: Only one scholarship or fee waiver may be active at a time for a student. Scholarship claims are not automatically adjusted against pending dues.\nFee details:\n- Students with disciplinary action or a backlog of more than two "
+        },
+        {
+          "id": "V06",
+          "language": "en",
+          "query": "When are odd semester results published?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "10 January 2027"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 28.2,
+          "answer_preview": "Direct answer: Odd semester results are published on 10 January 2027. Even Semester (2027) Even semester classes run from 12 January 2027 to 7 May 2027.\nFee details:\n- semester results are published on 20 June 2027. The odd semester fee pay"
+        },
+        {
+          "id": "V07",
+          "language": "te",
+          "query": "సప్లిమెంటరీ పరీక్ష ఫీజు ఎంత?",
+          "expected_source": "documents",
+          "used_source": "records",
+          "source_correct": false,
+          "expected_facts": [
+            "1500"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "te",
+          "response_ms": 10.8,
+          "answer_preview": "నేరుగా సమాధానం: ఈ విద్యార్థికి పరీక్షల ఫీజు ₹3,000.00 నమోదు కాగా, ₹3,000.00 చెల్లించారు మరియు ₹0.00 బాకీ ఉంది.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మొత్తం: "
+        },
+        {
+          "id": "V08",
+          "language": "te",
+          "query": "హాస్టల్ ఫీజు రీఫండ్ ఎలా ఇస్తారు?",
+          "expected_source": "documents",
+          "used_source": "records_and_documents",
+          "source_correct": true,
+          "expected_facts": [
+            "pro-rata"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "te",
+          "response_ms": 29.6,
+          "answer_preview": "నేరుగా సమాధానం: ఈ విద్యార్థికి హాస్టల్ ఫీజు ₹30,000.00 నమోదు కాగా, ₹15,000.00 చెల్లించారు మరియు ₹15,000.00 బాకీ ఉంది.\nఫీజు వివరాలు:\nవిద్యార్థి: Ananya Sharma (2300030001)\nమొత్తం ఫీజు: ₹1,48,000.00\nచెల్లించిన మొత్తం: ₹1,08,000.00\nబాకీ ఉన్న మ"
+        },
+        {
+          "id": "V09",
+          "language": "hi",
+          "query": "बैंक चालान से भुगतान कितने दिन में जमा होता है?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "3 working days"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 59.9,
+          "answer_preview": "सीधा उत्तर: Late fee once paid is not refundable. The institute does not currently operate an online payment gateway.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemini API कुंजी सेट नहीं है): नीचे दिया गया अंश प्राप्त दस्तावेज़ से यथावत उद्धृत है (अंग्रे"
+        },
+        {
+          "id": "V10",
+          "language": "hi",
+          "query": "क्या एक साथ दो छात्रवृत्ति मिल सकती हैं?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "one scholarship"
+          ],
+          "facts_present": false,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 55.5,
+          "answer_preview": "सीधा उत्तर: A merit scholarship provides a 25 percent waiver on the annual tuition fee only. Eligibility requires a CGPA of 9.0 or above in the previous academic year and at least 75 percent attendance.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemini A"
+        },
+        {
+          "id": "V11",
+          "language": "ta",
+          "query": "சேர்க்கை கட்டணம் திரும்ப கிடைக்குமா?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "non-refundable"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "ta",
+          "response_ms": 66.0,
+          "answer_preview": "நேரடி பதில்: Fee after Admission Cancellation If a student withdraws before the commencement of classes, 90 percent of the tuition fee paid is refunded after deducting the non-refundable admission fee. If the written withdrawal request is r"
+        },
+        {
+          "id": "V12",
+          "language": "mixed",
+          "query": "supplementary exam fee kitni lagegi?",
+          "expected_source": "documents",
+          "used_source": "records",
+          "source_correct": false,
+          "expected_facts": [
+            "1500"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 27.7,
+          "answer_preview": "सीधा उत्तर: इस छात्र के लिए परीक्षा शुल्क ₹3,000.00 दर्ज है: ₹3,000.00 जमा और ₹0.00 बाकी है।\nशुल्क विवरण:\nछात्र: Ananya Sharma (2300030001)\nकुल फीस: ₹1,48,000.00\nकुल जमा राशि: ₹1,08,000.00\nबकाया राशि: ₹40,000.00\nभुगतान की स्थिति: आंशिक भुगत"
+        },
+        {
+          "id": "V13",
+          "language": "mixed",
+          "query": "scholarship last date eppo?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "31 August 2026"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 27.9,
+          "answer_preview": "Direct answer: The last date to pay the examination fee for the odd semester is 20 September 2026. The last date to pay the examination fee for the even semester is 20 February 2027.\nFee details:\n- Hostel and transport fees are due on the s"
+        },
+        {
+          "id": "V14",
+          "language": "mixed",
+          "query": "fee office enga irukku?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "Room 102"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "ta",
+          "response_ms": 29.0,
+          "answer_preview": "நேரடி பதில்: The fee office is open from 9:30 AM to 4:00 PM on Monday to Friday, except on public holidays. The fee office is located in Administrative Block, Room 102.\nதரைப்படுத்தப்பட்ட எக்ஸ்ட்ராக்டிவ் பயன்முறை (Gemini API விசை அமைக்கப்படவ"
+        },
+        {
+          "id": "V15",
+          "language": "en",
+          "query": "How much do I still owe for transport?",
+          "expected_source": "records",
+          "used_source": "records",
+          "source_correct": true,
+          "expected_facts": [
+            "12000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 11.4,
+          "answer_preview": "Direct answer: The Transport fee recorded for this student is ₹12,000.00: ₹0.00 paid and ₹12,000.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹"
+        },
+        {
+          "id": "V16",
+          "language": "ta",
+          "query": "நான் இதுவரை எவ்வளவு கட்டணம் செலுத்தியுள்ளேன்?",
+          "expected_source": "records",
+          "used_source": "records",
+          "source_correct": true,
+          "expected_facts": [
+            "108000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "ta",
+          "response_ms": 11.9,
+          "answer_preview": "நேரடி பதில்: இதுவரை செலுத்திய மொத்தக் கட்டணம் ₹1,08,000.00.\nகட்டண விவரங்கள்:\nமாணவர்: Ananya Sharma (2300030001)\nமொத்தக் கட்டணம்: ₹1,48,000.00\nசெலுத்திய மொத்தத் தொகை: ₹1,08,000.00\nநிலுவைத் தொகை: ₹40,000.00\nசெலுத்தும் நிலை: பகுதியாகச் செலுத்த"
+        },
+        {
+          "id": "V17",
+          "language": "en",
+          "query": "What is the MBBS course fee?",
+          "expected_source": "not_found",
+          "used_source": "not_found",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 24.5,
+          "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+        },
+        {
+          "id": "V18",
+          "language": "en",
+          "query": "How much does a meal cost in the canteen?",
+          "expected_source": "not_found",
+          "used_source": "not_found",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 17.4,
+          "answer_preview": "उपलब्ध शुल्क दस्तावेज़ों में मुझे यह जानकारी नहीं मिली। कृपया कॉलेज प्रशासन से संपर्क करें।"
+        },
+        {
+          "id": "V19",
+          "language": "hi",
+          "query": "यूनिफॉर्म की फीस कितनी है?",
+          "expected_source": "not_found",
+          "used_source": "not_found",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 17.8,
+          "answer_preview": "उपलब्ध शुल्क दस्तावेज़ों में मुझे यह जानकारी नहीं मिली। कृपया कॉलेज प्रशासन से संपर्क करें।"
+        },
+        {
+          "id": "V20",
+          "language": "mixed",
+          "query": "bus pass refund milega kya?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "pro-rata"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 23.4,
+          "answer_preview": "सीधा उत्तर: Transport fee is refunded on a pro-rata quarterly basis if the bus pass has not been used for the remaining period. The caution deposit of Rs. 5,000 is refundable in full after library and laboratory no-dues clearance, normally "
+        }
+      ]
+    }
+  },
+  "heldout_v1": {
+    "note": "Held-out v1. Scored once on 2026-12-26 BEFORE fixes (lang 83.3%, R@k 0.74, MRR 0.82, abstention 66.7%, source 75%, facts 76.9%, grounded 100%). Its failures were then used to fix the system, so later scores on v1 are NOT an unbiased estimate.",
+    "frozen_at": "2026-12-26",
+    "language_detection": {
+      "n": 12,
+      "accuracy_percent": 100.0,
+      "per_language": {
+        "en": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "te": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "hi": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "ta": {
+          "n": 2,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        },
+        "mixed": {
+          "n": 4,
+          "accuracy_percent": 100.0,
+          "base_language_accuracy_percent": 100.0
+        }
+      },
+      "confusion": {
+        "en": {
+          "en": 2
+        },
+        "te": {
+          "te": 2
+        },
+        "hi": {
+          "hi": 2
+        },
+        "ta": {
+          "ta": 2
+        },
+        "mixed": {
+          "mixed-te": 2,
+          "mixed-hi": 1,
+          "mixed-ta": 1
+        }
+      },
+      "mean_processing_ms": 0.5558,
+      "errors": [],
+      "items": [
+        {
+          "text": "Can I pay the fee by demand draft?",
+          "gold": [
+            "en",
+            "en"
+          ],
+          "predicted": [
+            "en",
+            "en"
+          ],
+          "correct": true,
+          "confidence": 0.82,
+          "ms": 0.37
+        },
+        {
+          "text": "Any discount for toppers?",
+          "gold": [
+            "en",
+            "en"
+          ],
+          "predicted": [
+            "en",
+            "en"
+          ],
+          "correct": true,
+          "confidence": 0.57,
+          "ms": 0.24
+        },
+        {
+          "text": "లైబ్రరీ ఫీజు ఎంత కట్టాలి?",
+          "gold": [
+            "te",
+            "te"
+          ],
+          "predicted": [
+            "te",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 0.7
+        },
+        {
+          "text": "క్యాషన్ డిపాజిట్ తిరిగి ఇస్తారా?",
+          "gold": [
+            "te",
+            "te"
+          ],
+          "predicted": [
+            "te",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 0.59
+        },
+        {
+          "text": "बस का किराया कितना है?",
+          "gold": [
+            "hi",
+            "hi"
+          ],
+          "predicted": [
+            "hi",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 0.58
+        },
+        {
+          "text": "क्या चेक से भुगतान कर सकते हैं?",
+          "gold": [
+            "hi",
+            "hi"
+          ],
+          "predicted": [
+            "hi",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 0.62
+        },
+        {
+          "text": "நூலக கட்டணம் எவ்வளவு?",
+          "gold": [
+            "ta",
+            "ta"
+          ],
+          "predicted": [
+            "ta",
+            "ta"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 0.54
+        },
+        {
+          "text": "தாமதக் கட்டணம் எவ்வளவு?",
+          "gold": [
+            "ta",
+            "ta"
+          ],
+          "predicted": [
+            "ta",
+            "ta"
+          ],
+          "correct": true,
+          "confidence": 0.99,
+          "ms": 0.49
+        },
+        {
+          "text": "library fee entha kattali?",
+          "gold": [
+            "mixed",
+            "te"
+          ],
+          "predicted": [
+            "mixed",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 0.6
+        },
+        {
+          "text": "scholarship ke liye CGPA kitna chahiye?",
+          "gold": [
+            "mixed",
+            "hi"
+          ],
+          "predicted": [
+            "mixed",
+            "hi"
+          ],
+          "correct": true,
+          "confidence": 0.95,
+          "ms": 0.73
+        },
+        {
+          "text": "caution deposit thirumba kidaikuma?",
+          "gold": [
+            "mixed",
+            "ta"
+          ],
+          "predicted": [
+            "mixed",
+            "ta"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 0.59
+        },
+        {
+          "text": "cheque tho pay cheyyocha?",
+          "gold": [
+            "mixed",
+            "te"
+          ],
+          "predicted": [
+            "mixed",
+            "te"
+          ],
+          "correct": true,
+          "confidence": 0.79,
+          "ms": 0.62
+        }
+      ]
+    },
+    "retrieval": {
+      "top_k_chunks": 5,
+      "n_document_queries": 11,
+      "precision_at_k": 0.8636,
+      "recall_at_k": 0.9242,
+      "hit_at_1": 0.9091,
+      "mrr": 0.9545,
+      "n_out_of_scope": 3,
+      "abstention_accuracy_percent": 100.0,
+      "mean_retrieval_ms": 27.3429,
+      "per_language": {
+        "en": {
+          "n": 6,
+          "precision": 0.8611,
+          "recall": 0.8611,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "te": {
+          "n": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "hi": {
+          "n": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        },
+        "ta": {
+          "n": 1,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "hit_at_1": 0.0,
+          "mrr": 0.5
+        },
+        "mixed": {
+          "n": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "items": [
+        {
+          "id": "H01",
+          "language": "en",
+          "query": "Can I pay my fees using a demand draft?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "payment_guidelines_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6075
+          ],
+          "ms": 12.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H02",
+          "language": "en",
+          "query": "How much is the library fee each year?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "fee_structure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.5985
+          ],
+          "ms": 10.0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H03",
+          "language": "en",
+          "query": "What waiver does the means-cum-merit scholarship give?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "scholarship_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6449
+          ],
+          "ms": 10.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H04",
+          "language": "en",
+          "query": "When are hall tickets released?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "exam_fee_circular_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.4225
+          ],
+          "ms": 10.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H05",
+          "language": "en",
+          "query": "What is the one-time admission fee?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "fee_structure_2026-2027.pdf",
+            "fee_brochure_2026-2027.pdf",
+            "scholarship_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.613,
+            0.6081,
+            0.5846
+          ],
+          "ms": 10.2,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H06",
+          "language": "en",
+          "query": "How much tuition is refunded if I withdraw within 15 days of classes starting?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "refund_policy_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.7411,
+            0.7206,
+            0.6771
+          ],
+          "ms": 11.3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H07",
+          "language": "te",
+          "query": "క్యాషన్ డిపాజిట్ తిరిగి ఇస్తారా?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "fee_structure_2026-2027.pdf",
+            "refund_policy_2026-2027.pdf",
+            "fee_brochure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.6174,
+            0.6003,
+            0.5552
+          ],
+          "ms": 10.1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H08",
+          "language": "hi",
+          "query": "क्या चेक से फीस भुगतान कर सकते हैं?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "payment_guidelines_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.5694
+          ],
+          "ms": 10.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H09",
+          "language": "ta",
+          "query": "தாமதக் கட்டணம் ஒரு நாளுக்கு எவ்வளவு?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "exam_fee_circular_2026-2027.pdf",
+            "payment_guidelines_2026-2027.pdf",
+            "refund_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.5865,
+            0.5803,
+            0.5232
+          ],
+          "ms": 9.3,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit_at_1": false,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "H10",
+          "language": "mixed",
+          "query": "scholarship ke liye CGPA kitna chahiye?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "scholarship_policy_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.67
+          ],
+          "ms": 236.6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H11",
+          "language": "mixed",
+          "query": "ECE tuition fee entha?",
+          "expected_source": "documents",
+          "retrieved_documents": [
+            "fee_brochure_2026-2027.pdf",
+            "fee_structure_2026-2027.pdf"
+          ],
+          "top_scores": [
+            0.7204,
+            0.7069,
+            0.6064
+          ],
+          "ms": 8.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit_at_1": true,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "H14",
+          "language": "en",
+          "query": "What is the fee for the MCA course?",
+          "expected_source": "not_found",
+          "retrieved_documents": [],
+          "top_scores": [],
+          "ms": 16.5,
+          "abstained": true
+        },
+        {
+          "id": "H15",
+          "language": "en",
+          "query": "Is there a fee for the campus gym membership?",
+          "expected_source": "not_found",
+          "retrieved_documents": [],
+          "top_scores": [],
+          "ms": 9.5,
+          "abstained": true
+        },
+        {
+          "id": "H16",
+          "language": "te",
+          "query": "ఎంబీఏ ఫీజు ఎంత?",
+          "expected_source": "not_found",
+          "retrieved_documents": [],
+          "top_scores": [],
+          "ms": 16.8,
+          "abstained": true
+        }
+      ]
+    },
+    "end_to_end": {
+      "n": 16,
+      "note": "Fee-amount questions (tuition/hostel/transport/exam) asked by a logged-in student may be answered from that student's own fee record or from the documents; both are accepted.",
+      "generator": "extractive_fallback",
+      "source_accuracy_percent": 100.0,
+      "fact_relevance_percent": 100.0,
+      "groundedness_percent": 100.0,
+      "per_language_source_accuracy": {
+        "en": 100.0,
+        "te": 100.0,
+        "hi": 100.0,
+        "ta": 100.0,
+        "mixed": 100.0
+      },
+      "per_language_fact_relevance": {
+        "en": 100.0,
+        "te": 100.0,
+        "hi": 100.0,
+        "ta": 100.0,
+        "mixed": 100.0
+      },
+      "latency_ms": {
+        "mean": 16.6125,
+        "median": 17.7,
+        "p95": 23.0,
+        "max": 24.9
+      },
+      "items": [
+        {
+          "id": "H01",
+          "language": "en",
+          "query": "Can I pay my fees using a demand draft?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "demand draft"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 16.6,
+          "answer_preview": "Direct answer: Students may pay fees at the fee office by cash up to Rs. 10,000, by cheque, by demand draft, by debit card or by credit card. Cash payments above Rs. 10,000 are not accepted at the fee office.\nSources: [Source D1] payment gu"
+        },
+        {
+          "id": "H02",
+          "language": "en",
+          "query": "How much is the library fee each year?",
+          "expected_source": "documents/records",
+          "used_source": "records",
+          "source_correct": true,
+          "expected_facts": [
+            "2000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 6.5,
+          "answer_preview": "Direct answer: The Library fee recorded for this student is ₹2,000.00: ₹0.00 paid and ₹2,000.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹40,0"
+        },
+        {
+          "id": "H03",
+          "language": "en",
+          "query": "What waiver does the means-cum-merit scholarship give?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "50"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 17.7,
+          "answer_preview": "Direct answer: Means-cum-Merit Scholarship A means-cum-merit scholarship provides a 50 percent waiver on the annual tuition fee only. Eligibility requires total annual family income of Rs. 3,50,000 or less and at least 75 percent attendance"
+        },
+        {
+          "id": "H04",
+          "language": "en",
+          "query": "When are hall tickets released?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "3 days"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 16.0,
+          "answer_preview": "Direct answer: Hall tickets are released at the examination cell 3 days before the examinations begin. The supplementary examination fee is Rs.\nSources: [Source D1] exam fee circular 2026-2027 (page 1) (similarity 0.4225)"
+        },
+        {
+          "id": "H05",
+          "language": "en",
+          "query": "What is the one-time admission fee?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "10000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 17.7,
+          "answer_preview": "Direct answer: One-time Fees One-time admission fee is Rs. 10,000. Refundable caution deposit is Rs. 5,000.\nFee details:\n- One-time Fees for First-year Students The admission fee is Rs. 10,000 and is payable once at the time of admission. T"
+        },
+        {
+          "id": "H06",
+          "language": "en",
+          "query": "How much tuition is refunded if I withdraw within 15 days of classes starting?",
+          "expected_source": "documents",
+          "used_source": "records_and_documents",
+          "source_correct": true,
+          "expected_facts": [
+            "50"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 21.8,
+          "answer_preview": "Direct answer: The Tuition fee recorded for this student is ₹90,000.00: ₹90,000.00 paid and ₹0.00 pending.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹40"
+        },
+        {
+          "id": "H07",
+          "language": "te",
+          "query": "క్యాషన్ డిపాజిట్ తిరిగి ఇస్తారా?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "5000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "te",
+          "response_ms": 18.6,
+          "answer_preview": "నేరుగా సమాధానం: The caution deposit of Rs. 5,000 is refundable in full after library and laboratory no-dues clearance, normally within 30 days. Non-refundable Fees Examination fee and late fee are non-refundable.\nగ్రౌండెడ్ ఎక్స్‌ట్రాక్టివ్ "
+        },
+        {
+          "id": "H08",
+          "language": "hi",
+          "query": "क्या चेक से फीस भुगतान कर सकते हैं?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "cheque"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 16.9,
+          "answer_preview": "सीधा उत्तर: Students may pay fees at the fee office by cash up to Rs. 10,000, by cheque, by demand draft, by debit card or by credit card. Cash payments above Rs. 10,000 are not accepted at the fee office.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemin"
+        },
+        {
+          "id": "H09",
+          "language": "ta",
+          "query": "தாமதக் கட்டணம் ஒரு நாளுக்கு எவ்வளவு?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "50"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "ta",
+          "response_ms": 18.9,
+          "answer_preview": "நேரடி பதில்: A late fee of Rs. 50 per day is charged after a fee deadline, up to a maximum of Rs. 2,000 per fee category. Late fee once paid is not refundable.\nதரைப்படுத்தப்பட்ட எக்ஸ்ட்ராக்டிவ் பயன்முறை (Gemini API விசை அமைக்கப்படவில்லை): க"
+        },
+        {
+          "id": "H10",
+          "language": "mixed",
+          "query": "scholarship ke liye CGPA kitna chahiye?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "9.0"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 17.7,
+          "answer_preview": "सीधा उत्तर: A merit scholarship provides a 25 percent waiver on the annual tuition fee only. Eligibility requires a CGPA of 9.0 or above in the previous academic year and at least 75 percent attendance.\nग्राउंडेड एक्सट्रैक्टिव मोड (Gemini A"
+        },
+        {
+          "id": "H11",
+          "language": "mixed",
+          "query": "ECE tuition fee entha?",
+          "expected_source": "documents",
+          "used_source": "documents",
+          "source_correct": true,
+          "expected_facts": [
+            "85000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "te",
+          "response_ms": 17.9,
+          "answer_preview": "నేరుగా సమాధానం: B.Tech Electronics and Communication Engineering (ECE): tuition fee Rs. 85,000; examination fee Rs. 3,000; laboratory fee Rs. 8,000; library fee Rs. 2,000; other academic charges Rs. 3,000. Total compulsory fee is Rs. 1,01,0"
+        },
+        {
+          "id": "H12",
+          "language": "en",
+          "query": "What is my next fee deadline?",
+          "expected_source": "records",
+          "used_source": "records",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 5.9,
+          "answer_preview": "Direct answer: The next fee deadline is 15 Jan 2027 for Hostel fee, with ₹15,000.00 still outstanding.\nFee details:\nFor student: Ananya Sharma (2300030001)\nTotal fee: ₹1,48,000.00\nTotal amount paid: ₹1,08,000.00\nOutstanding balance: ₹40,000"
+        },
+        {
+          "id": "H13",
+          "language": "hi",
+          "query": "अब तक मैंने कितनी फीस जमा की है?",
+          "expected_source": "records",
+          "used_source": "records",
+          "source_correct": true,
+          "expected_facts": [
+            "108000"
+          ],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "hi",
+          "response_ms": 8.3,
+          "answer_preview": "सीधा उत्तर: अब तक जमा किया गया कुल शुल्क ₹1,08,000.00 है।\nशुल्क विवरण:\nछात्र: Ananya Sharma (2300030001)\nकुल फीस: ₹1,48,000.00\nकुल जमा राशि: ₹1,08,000.00\nबकाया राशि: ₹40,000.00\nभुगतान की स्थिति: आंशिक भुगतान\nअंतिम तारीख: 15 Jan 2027 (हॉस्टल"
+        },
+        {
+          "id": "H14",
+          "language": "en",
+          "query": "What is the fee for the MCA course?",
+          "expected_source": "not_found",
+          "used_source": "not_found",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 23.0,
+          "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+        },
+        {
+          "id": "H15",
+          "language": "en",
+          "query": "Is there a fee for the campus gym membership?",
+          "expected_source": "not_found",
+          "used_source": "not_found",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "en",
+          "response_ms": 17.4,
+          "answer_preview": "I could not find this information in the available fee documents. Please contact the college administration."
+        },
+        {
+          "id": "H16",
+          "language": "te",
+          "query": "ఎంబీఏ ఫీజు ఎంత?",
+          "expected_source": "not_found",
+          "used_source": "not_found",
+          "source_correct": true,
+          "expected_facts": [],
+          "facts_present": true,
+          "grounded": true,
+          "unsupported_numbers": [],
+          "provider": "extractive_fallback",
+          "response_language": "te",
+          "response_ms": 24.9,
+          "answer_preview": "అందుబాటులో ఉన్న ఫీజు పత్రాలలో ఈ సమాచారం నాకు కనిపించలేదు. దయచేసి కళాశాల పరిపాలనను సంప్రదించండి."
+        }
+      ]
+    }
+  },
+  "access_control": {
+    "n": 11,
+    "correct_percent": 100.0,
+    "unauthorised_blocked": "9/9",
+    "items": [
+      {
+        "case": "Parent reads an unlinked child's fees",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Parent reads an unlinked child's payments",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Parent opens an unlinked student's details",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Parent chats about an unlinked child",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Parent calls an admin endpoint",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Student calls an admin endpoint",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Student calls a parent endpoint",
+        "expected": "deny",
+        "status": 403,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "No token on student fees",
+        "expected": "deny",
+        "status": 401,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Forged token",
+        "expected": "deny",
+        "status": 401,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Parent reads own linked child's fees",
+        "expected": "allow",
+        "status": 200,
+        "correct": true,
+        "data_leaked": false
+      },
+      {
+        "case": "Student reads own fees",
+        "expected": "allow",
+        "status": 200,
+        "correct": true,
+        "data_leaked": false
+      }
+    ]
+  },
+  "headline": {
+    "Language detection accuracy": "100.0% (n=54)",
+    "Entity preservation": "100.0%",
+    "Cross-lingual similarity (same / unrelated)": "0.8063 / 0.5712",
+    "Retrieval precision@k": 0.6472,
+    "Retrieval recall@k": 0.9583,
+    "Retrieval MRR": 1.0,
+    "Out-of-scope abstention": "100.0%",
+    "Answer source accuracy": "100.0%",
+    "Answer fact relevance": "96.8%",
+    "Answer groundedness": "100.0%",
+    "Mean response time": "17.6472 ms",
+    "Access-control checks correct": "100.0%",
+    "HELD-OUT v2 (unbiased) language detection": "92.9% (n=14)",
+    "HELD-OUT v2 (unbiased) retrieval P@k / R@k / MRR": "0.6056 / 0.9667 / 0.9667",
+    "HELD-OUT v2 (unbiased) abstention": "100.0%",
+    "HELD-OUT v2 (unbiased) source / facts / grounded": "85.0% / 94.1% / 100.0%",
+    "Held-out v1 (used for fixes) language detection": "100.0% (n=12)",
+    "Held-out v1 (used for fixes) retrieval P@k / R@k / MRR": "0.8636 / 0.9242 / 0.9545",
+    "Held-out v1 (used for fixes) abstention": "100.0%",
+    "Held-out v1 (used for fixes) source / facts / grounded": "100.0% / 100.0% / 100.0%"
+  },
+  "charts": [
+    "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\language_detection_accuracy.png",
+    "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\tokenizer_fertility.png",
+    "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\cross_lingual_similarity.png",
+    "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\retrieval_by_language.png",
+    "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\response_time_hist.png",
+    "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\answer_quality.png"
+  ],
+  "artifacts": {
+    "report_json": "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\evaluation_report.json",
+    "report_md": "E:\\Fee-Query-Assistant\\data\\evaluation\\results\\evaluation_report.md"
+  }
+}

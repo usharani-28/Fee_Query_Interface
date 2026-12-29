@@ -1,0 +1,1394 @@
+{
+ "description": "Labelled evaluation dataset for the Education Fee Query Assistant (academic project).",
+ "provenance": "All items were written by the project author against the FICTIONAL sample documents in data/documents/samples/ and the fictional demo student records. They are not collected from real users, and the labels are the author's judgement. Results measured on this set describe this small set only and should not be generalised to real-world traffic.",
+ "label_scheme": {
+  "language": "en | te | hi | ta | mixed  (mixed = romanized / code-mixed Indic + English)",
+  "base_language": "en | te | hi | ta  (the Indic language behind a code-mixed query)",
+  "expected_source": "records (student DB) | documents (RAG) | not_found (must abstain)",
+  "relevant_documents": "sample PDF filenames that contain the answer (gold set for precision/recall)",
+  "expected_facts": "digit strings or keywords that a correct answer must contain (commas ignored)",
+  "acceptable_sources": "optional: sources that are all correct for the item (e.g. a student's own record for 'CSE tuition fee?')"
+ },
+ "language_detection": [
+  {
+   "text": "What is the tuition fee for CSE?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "How much hostel fee do I have to pay?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "When is the last date for the exam fee?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "Is the caution deposit refundable?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "Show my payment history",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "What is the late fee per day?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "Who is eligible for the merit scholarship?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "Pending balance for roll number 2300030001",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "Fee office timings please",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "transport fee?",
+   "language": "en",
+   "base_language": "en"
+  },
+  {
+   "text": "హాస్టల్ ఫీజు ఎంత?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "నా పిల్లల ఫీజు ఎంత బాకీ ఉంది?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "ఇప్పటివరకు ఎంత ఫీజు చెల్లించారు?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "ట్యూషన్ ఫీజు ఎంత?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "ఫీజు చెల్లించడానికి చివరి తేదీ ఏమిటి?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "స్కాలర్‌షిప్ కోసం అర్హత ఏమిటి?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "రీఫండ్ పాలసీ ఏమిటి?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "పరీక్ష ఫీజు ఎంత?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "బస్ ఫీజు ఎంత?",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "నా చెల్లింపుల చరిత్ర చూపించు",
+   "language": "te",
+   "base_language": "te"
+  },
+  {
+   "text": "मेरे बच्चे की कितनी फीस बाकी है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "अब तक कितनी फीस जमा हुई है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "हॉस्टल फीस कितनी है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "ट्यूशन फीस कितनी है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "फीस जमा करने की अंतिम तिथि क्या है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "छात्रवृत्ति के लिए पात्रता क्या है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "फीस वापसी की नीति क्या है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "परीक्षा शुल्क कितना है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "देर से भुगतान पर कितना जुर्माना है?",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "मेरा भुगतान इतिहास दिखाइए",
+   "language": "hi",
+   "base_language": "hi"
+  },
+  {
+   "text": "என் குழந்தையின் கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "விடுதி கட்டணம் எவ்வளவு?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "கல்வி கட்டணம் எவ்வளவு?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "இதுவரை எவ்வளவு கட்டணம் செலுத்தப்பட்டது?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "கட்டணம் செலுத்த கடைசி தேதி என்ன?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "உதவித்தொகைக்கு தகுதி என்ன?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "கட்டணம் திரும்பப் பெறும் கொள்கை என்ன?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "தேர்வு கட்டணம் எவ்வளவு?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "பேருந்து கட்டணம் எவ்வளவு?",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "என் கட்டண வரலாற்றைக் காட்டு",
+   "language": "ta",
+   "base_language": "ta"
+  },
+  {
+   "text": "CSE fee entha?",
+   "language": "mixed",
+   "base_language": "te"
+  },
+  {
+   "text": "Hostel fee details cheppu.",
+   "language": "mixed",
+   "base_language": "te"
+  },
+  {
+   "text": "My child fee entha?",
+   "language": "mixed",
+   "base_language": "te"
+  },
+  {
+   "text": "naa fee entha baaki undi?",
+   "language": "mixed",
+   "base_language": "te"
+  },
+  {
+   "text": "exam fee last date eppudu?",
+   "language": "mixed",
+   "base_language": "te"
+  },
+  {
+   "text": "Total fees kitna hai?",
+   "language": "mixed",
+   "base_language": "hi"
+  },
+  {
+   "text": "First year total fees kitna hai?",
+   "language": "mixed",
+   "base_language": "hi"
+  },
+  {
+   "text": "hostel fees kitni hai",
+   "language": "mixed",
+   "base_language": "hi"
+  },
+  {
+   "text": "mera fee kitna baaki hai?",
+   "language": "mixed",
+   "base_language": "hi"
+  },
+  {
+   "text": "refund kab milega?",
+   "language": "mixed",
+   "base_language": "hi"
+  },
+  {
+   "text": "Tuition fee evlo?",
+   "language": "mixed",
+   "base_language": "ta"
+  },
+  {
+   "text": "hostel fee evvalavu?",
+   "language": "mixed",
+   "base_language": "ta"
+  },
+  {
+   "text": "en fees evlo pending?",
+   "language": "mixed",
+   "base_language": "ta"
+  },
+  {
+   "text": "bus fee evlo?",
+   "language": "mixed",
+   "base_language": "ta"
+  }
+ ],
+ "rag_queries": [
+  {
+   "id": "E01",
+   "language": "en",
+   "query": "What is the annual tuition fee for CSE?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "90000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E02",
+   "language": "en",
+   "query": "How much is the hostel fee per academic year?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "30000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E03",
+   "language": "en",
+   "query": "What is the transport fee for the college bus?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "12000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E04",
+   "language": "en",
+   "query": "What percentage of tuition is refunded if I withdraw before classes start?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "refund_policy_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "90"
+   ]
+  },
+  {
+   "id": "E05",
+   "language": "en",
+   "query": "What is the late fee per day for delayed payment?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "payment_guidelines_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "50"
+   ]
+  },
+  {
+   "id": "E06",
+   "language": "en",
+   "query": "What CGPA is required for the merit scholarship?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "scholarship_policy_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "9.0"
+   ]
+  },
+  {
+   "id": "E07",
+   "language": "en",
+   "query": "What is the backlog examination fee per paper?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "exam_fee_circular_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "300"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E08",
+   "language": "en",
+   "query": "What are the fee office timings?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "payment_guidelines_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "9:30"
+   ]
+  },
+  {
+   "id": "E09",
+   "language": "en",
+   "query": "When does the even semester fee payment window open?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "academic_calendar_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "1 January 2027"
+   ]
+  },
+  {
+   "id": "E10",
+   "language": "en",
+   "query": "Is the caution deposit refundable?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "refund_policy_2026-2027.pdf",
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "5000"
+   ]
+  },
+  {
+   "id": "E11",
+   "language": "en",
+   "query": "What is the maximum cash payment accepted at the fee office?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "payment_guidelines_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "10000"
+   ]
+  },
+  {
+   "id": "E12",
+   "language": "en",
+   "query": "What is the family income limit for the means-cum-merit scholarship?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "scholarship_policy_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "350000"
+   ]
+  },
+  {
+   "id": "E13",
+   "language": "te",
+   "query": "హాస్టల్ ఫీజు ఎంత?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "30000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E14",
+   "language": "te",
+   "query": "పరీక్ష ఫీజు ఎంత?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "exam_fee_circular_2026-2027.pdf",
+    "fee_structure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "1500"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E15",
+   "language": "te",
+   "query": "రీఫండ్ పాలసీ ఏమిటి?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "refund_policy_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "refund"
+   ],
+   "note": "Broad question: any passage of the refund policy is a correct answer."
+  },
+  {
+   "id": "E16",
+   "language": "hi",
+   "query": "हॉस्टल फीस कितनी है?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "30000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E17",
+   "language": "hi",
+   "query": "देर से भुगतान पर प्रति दिन कितना लेट फीस है?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "payment_guidelines_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "50"
+   ]
+  },
+  {
+   "id": "E18",
+   "language": "hi",
+   "query": "छात्रवृत्ति के लिए पात्रता क्या है?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "scholarship_policy_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "9.0"
+   ]
+  },
+  {
+   "id": "E19",
+   "language": "ta",
+   "query": "விடுதி கட்டணம் எவ்வளவு?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "30000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E20",
+   "language": "ta",
+   "query": "தேர்வு கட்டணம் எவ்வளவு?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "exam_fee_circular_2026-2027.pdf",
+    "fee_structure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "1500"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E21",
+   "language": "mixed",
+   "query": "Hostel fee details cheppu.",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "30000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E22",
+   "language": "mixed",
+   "query": "CSE tuition fee entha?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "90000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "E23",
+   "language": "mixed",
+   "query": "late fee per day kitna hai?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "payment_guidelines_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "50"
+   ]
+  },
+  {
+   "id": "E24",
+   "language": "mixed",
+   "query": "bus transport fee evlo?",
+   "expected_source": "documents",
+   "relevant_documents": [
+    "fee_structure_2026-2027.pdf",
+    "fee_brochure_2026-2027.pdf"
+   ],
+   "expected_facts": [
+    "12000"
+   ],
+   "acceptable_sources": [
+    "documents",
+    "records"
+   ]
+  },
+  {
+   "id": "R01",
+   "language": "en",
+   "query": "How much fee is pending?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@outstanding"
+   ]
+  },
+  {
+   "id": "R02",
+   "language": "en",
+   "query": "How much have I paid so far?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@paid"
+   ]
+  },
+  {
+   "id": "R03",
+   "language": "te",
+   "query": "నా ఫీజు ఎంత బాకీ ఉంది?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@outstanding"
+   ]
+  },
+  {
+   "id": "R04",
+   "language": "hi",
+   "query": "मेरी कितनी फीस बाकी है?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@outstanding"
+   ]
+  },
+  {
+   "id": "R05",
+   "language": "ta",
+   "query": "என் கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@outstanding"
+   ]
+  },
+  {
+   "id": "R06",
+   "language": "mixed",
+   "query": "naa fee entha baaki undi?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@outstanding"
+   ]
+  },
+  {
+   "id": "R07",
+   "language": "mixed",
+   "query": "mera total fee kitna hai?",
+   "expected_source": "records",
+   "relevant_documents": [],
+   "expected_facts": [
+    "@total"
+   ]
+  },
+  {
+   "id": "N01",
+   "language": "en",
+   "query": "What is the fee for the MBA program?",
+   "expected_source": "not_found",
+   "relevant_documents": [],
+   "expected_facts": []
+  },
+  {
+   "id": "N02",
+   "language": "en",
+   "query": "Does the college offer a sports quota fee concession?",
+   "expected_source": "not_found",
+   "relevant_documents": [],
+   "expected_facts": []
+  },
+  {
+   "id": "N03",
+   "language": "en",
+   "query": "What is the fee for the PhD program in physics?",
+   "expected_source": "not_found",
+   "relevant_documents": [],
+   "expected_facts": []
+  },
+  {
+   "id": "N04",
+   "language": "en",
+   "query": "What is the parking fee for cars on campus?",
+   "expected_source": "not_found",
+   "relevant_documents": [],
+   "expected_facts": []
+  },
+  {
+   "id": "N05",
+   "language": "hi",
+   "query": "एमबीए की फीस कितनी है?",
+   "expected_source": "not_found",
+   "relevant_documents": [],
+   "expected_facts": []
+  }
+ ],
+ "cross_lingual_pairs": [
+  [
+   "What is the hostel fee?",
+   "హాస్టల్ ఫీజు ఎంత?",
+   "हॉस्टल फीस कितनी है?",
+   "விடுதி கட்டணம் எவ்வளவு?",
+   "Hostel fee entha?"
+  ],
+  [
+   "How much fee is pending?",
+   "ఫీజు ఎంత బాకీ ఉంది?",
+   "कितनी फीस बाकी है?",
+   "கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?",
+   "fee kitna baaki hai?"
+  ],
+  [
+   "What is the examination fee?",
+   "పరీక్ష ఫీజు ఎంత?",
+   "परीक्षा शुल्क कितना है?",
+   "தேர்வு கட்டணம் எவ்வளவு?",
+   "exam fee evlo?"
+  ],
+  [
+   "What is the refund policy?",
+   "రీఫండ్ పాలసీ ఏమిటి?",
+   "फीस वापसी की नीति क्या है?",
+   "கட்டணம் திரும்பப் பெறும் கொள்கை என்ன?",
+   "refund policy enti?"
+  ]
+ ],
+ "entity_preservation": [
+  {
+   "text": "Roll number 2300030001 paid Rs. 20,000 on 12/08/2026",
+   "must_keep": [
+    "2300030001",
+    "20,000",
+    "12/08/2026"
+   ]
+  },
+  {
+   "text": "CSE semester 3 fee for 2026-2027 is ₹45,000",
+   "must_keep": [
+    "CSE",
+    "3",
+    "2026-2027",
+    "45,000"
+   ]
+  },
+  {
+   "text": "parent@2300030002 hostel fee ₹30,000 బాకీ",
+   "must_keep": [
+    "2300030002",
+    "30,000"
+   ]
+  },
+  {
+   "text": "ECE 2nd year fees कितनी है 2026-27",
+   "must_keep": [
+    "ECE",
+    "2026-27"
+   ]
+  },
+  {
+   "text": "Exam fee Rs. 1,500 last date 20 February 2027",
+   "must_keep": [
+    "1,500",
+    "20",
+    "2027"
+   ]
+  },
+  {
+   "text": "MECH tuition ₹75,000 evlo?",
+   "must_keep": [
+    "MECH",
+    "75,000"
+   ]
+  },
+  {
+   "text": "రోల్ నంబర్ 2400030004 కి ఫీజు ₹1,06,000",
+   "must_keep": [
+    "2400030004",
+    "1,06,000"
+   ]
+  },
+  {
+   "text": "सेमेस्टर 5 की फीस ₹ 90,000 है",
+   "must_keep": [
+    "5",
+    "90,000"
+   ]
+  }
+ ],
+ "heldout_v1": {
+  "note": "Held-out v1. Scored once on 2026-12-26 BEFORE fixes (lang 83.3%, R@k 0.74, MRR 0.82, abstention 66.7%, source 75%, facts 76.9%, grounded 100%). Its failures were then used to fix the system, so later scores on v1 are NOT an unbiased estimate.",
+  "frozen_at": "2026-12-26",
+  "language_detection": [
+   {
+    "text": "Can I pay the fee by demand draft?",
+    "language": "en",
+    "base_language": "en"
+   },
+   {
+    "text": "Any discount for toppers?",
+    "language": "en",
+    "base_language": "en"
+   },
+   {
+    "text": "లైబ్రరీ ఫీజు ఎంత కట్టాలి?",
+    "language": "te",
+    "base_language": "te"
+   },
+   {
+    "text": "క్యాషన్ డిపాజిట్ తిరిగి ఇస్తారా?",
+    "language": "te",
+    "base_language": "te"
+   },
+   {
+    "text": "बस का किराया कितना है?",
+    "language": "hi",
+    "base_language": "hi"
+   },
+   {
+    "text": "क्या चेक से भुगतान कर सकते हैं?",
+    "language": "hi",
+    "base_language": "hi"
+   },
+   {
+    "text": "நூலக கட்டணம் எவ்வளவு?",
+    "language": "ta",
+    "base_language": "ta"
+   },
+   {
+    "text": "தாமதக் கட்டணம் எவ்வளவு?",
+    "language": "ta",
+    "base_language": "ta"
+   },
+   {
+    "text": "library fee entha kattali?",
+    "language": "mixed",
+    "base_language": "te"
+   },
+   {
+    "text": "scholarship ke liye CGPA kitna chahiye?",
+    "language": "mixed",
+    "base_language": "hi"
+   },
+   {
+    "text": "caution deposit thirumba kidaikuma?",
+    "language": "mixed",
+    "base_language": "ta"
+   },
+   {
+    "text": "cheque tho pay cheyyocha?",
+    "language": "mixed",
+    "base_language": "te"
+   }
+  ],
+  "rag_queries": [
+   {
+    "id": "H01",
+    "language": "en",
+    "query": "Can I pay my fees using a demand draft?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "demand draft"
+    ]
+   },
+   {
+    "id": "H02",
+    "language": "en",
+    "query": "How much is the library fee each year?",
+    "expected_source": "documents",
+    "acceptable_sources": [
+     "documents",
+     "records"
+    ],
+    "relevant_documents": [
+     "fee_structure_2026-2027.pdf",
+     "fee_brochure_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "2000"
+    ]
+   },
+   {
+    "id": "H03",
+    "language": "en",
+    "query": "What waiver does the means-cum-merit scholarship give?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "scholarship_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "50"
+    ]
+   },
+   {
+    "id": "H04",
+    "language": "en",
+    "query": "When are hall tickets released?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "exam_fee_circular_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "3 days"
+    ]
+   },
+   {
+    "id": "H05",
+    "language": "en",
+    "query": "What is the one-time admission fee?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "fee_structure_2026-2027.pdf",
+     "fee_brochure_2026-2027.pdf",
+     "refund_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "10000"
+    ]
+   },
+   {
+    "id": "H06",
+    "language": "en",
+    "query": "How much tuition is refunded if I withdraw within 15 days of classes starting?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "refund_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "50"
+    ]
+   },
+   {
+    "id": "H07",
+    "language": "te",
+    "query": "క్యాషన్ డిపాజిట్ తిరిగి ఇస్తారా?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "refund_policy_2026-2027.pdf",
+     "fee_structure_2026-2027.pdf",
+     "fee_brochure_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "5000"
+    ]
+   },
+   {
+    "id": "H08",
+    "language": "hi",
+    "query": "क्या चेक से फीस भुगतान कर सकते हैं?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "cheque"
+    ]
+   },
+   {
+    "id": "H09",
+    "language": "ta",
+    "query": "தாமதக் கட்டணம் ஒரு நாளுக்கு எவ்வளவு?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "50"
+    ]
+   },
+   {
+    "id": "H10",
+    "language": "mixed",
+    "query": "scholarship ke liye CGPA kitna chahiye?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "scholarship_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "9.0"
+    ]
+   },
+   {
+    "id": "H11",
+    "language": "mixed",
+    "query": "ECE tuition fee entha?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "fee_structure_2026-2027.pdf",
+     "fee_brochure_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "85000"
+    ]
+   },
+   {
+    "id": "H12",
+    "language": "en",
+    "query": "What is my next fee deadline?",
+    "expected_source": "records",
+    "relevant_documents": [],
+    "expected_facts": []
+   },
+   {
+    "id": "H13",
+    "language": "hi",
+    "query": "अब तक मैंने कितनी फीस जमा की है?",
+    "expected_source": "records",
+    "relevant_documents": [],
+    "expected_facts": [
+     "@paid"
+    ]
+   },
+   {
+    "id": "H14",
+    "language": "en",
+    "query": "What is the fee for the MCA course?",
+    "expected_source": "not_found",
+    "relevant_documents": [],
+    "expected_facts": []
+   },
+   {
+    "id": "H15",
+    "language": "en",
+    "query": "Is there a fee for the campus gym membership?",
+    "expected_source": "not_found",
+    "relevant_documents": [],
+    "expected_facts": []
+   },
+   {
+    "id": "H16",
+    "language": "te",
+    "query": "ఎంబీఏ ఫీజు ఎంత?",
+    "expected_source": "not_found",
+    "relevant_documents": [],
+    "expected_facts": []
+   }
+  ]
+ },
+ "heldout": {
+  "note": "Held-out v2. Written after the v1-based fixes and evaluated once without further tuning. Use this as the unbiased estimate.",
+  "frozen_at": "2026-12-26",
+  "language_detection": [
+   {
+    "text": "Where is the fee office located?",
+    "language": "en",
+    "base_language": "en"
+   },
+   {
+    "text": "Is the exam fee refundable?",
+    "language": "en",
+    "base_language": "en"
+   },
+   {
+    "text": "సప్లిమెంటరీ పరీక్ష ఫీజు ఎంత?",
+    "language": "te",
+    "base_language": "te"
+   },
+   {
+    "text": "హాస్టల్ ఫీజు రీఫండ్ ఎలా ఇస్తారు?",
+    "language": "te",
+    "base_language": "te"
+   },
+   {
+    "text": "बैंक चालान से भुगतान कितने दिन में जमा होता है?",
+    "language": "hi",
+    "base_language": "hi"
+   },
+   {
+    "text": "क्या एक साथ दो छात्रवृत्ति मिल सकती हैं?",
+    "language": "hi",
+    "base_language": "hi"
+   },
+   {
+    "text": "தேர்வு முடிவுகள் எப்போது வெளியிடப்படும்?",
+    "language": "ta",
+    "base_language": "ta"
+   },
+   {
+    "text": "சேர்க்கை கட்டணம் திரும்ப கிடைக்குமா?",
+    "language": "ta",
+    "base_language": "ta"
+   },
+   {
+    "text": "hostel refund ela istaru?",
+    "language": "mixed",
+    "base_language": "te"
+   },
+   {
+    "text": "supplementary exam fee kitni lagegi?",
+    "language": "mixed",
+    "base_language": "hi"
+   },
+   {
+    "text": "scholarship last date eppo?",
+    "language": "mixed",
+    "base_language": "ta"
+   },
+   {
+    "text": "fee office enga irukku?",
+    "language": "mixed",
+    "base_language": "ta"
+   },
+   {
+    "text": "income certificate kavala scholarship ki?",
+    "language": "mixed",
+    "base_language": "te"
+   },
+   {
+    "text": "bus pass refund milega kya?",
+    "language": "mixed",
+    "base_language": "hi"
+   }
+  ],
+  "rag_queries": [
+   {
+    "id": "V01",
+    "language": "en",
+    "query": "Where is the fee office located?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "Room 102"
+    ]
+   },
+   {
+    "id": "V02",
+    "language": "en",
+    "query": "What is the supplementary examination fee?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "exam_fee_circular_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "1500"
+    ]
+   },
+   {
+    "id": "V03",
+    "language": "en",
+    "query": "Is the examination fee refundable?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "exam_fee_circular_2026-2027.pdf",
+     "refund_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "non-refundable"
+    ]
+   },
+   {
+    "id": "V04",
+    "language": "en",
+    "query": "How many days does it take for a bank challan payment to be credited?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "3 working days"
+    ]
+   },
+   {
+    "id": "V05",
+    "language": "en",
+    "query": "Can a student hold two scholarships at the same time?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "scholarship_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "one scholarship"
+    ]
+   },
+   {
+    "id": "V06",
+    "language": "en",
+    "query": "When are odd semester results published?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "academic_calendar_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "10 January 2027"
+    ]
+   },
+   {
+    "id": "V07",
+    "language": "te",
+    "query": "సప్లిమెంటరీ పరీక్ష ఫీజు ఎంత?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "exam_fee_circular_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "1500"
+    ]
+   },
+   {
+    "id": "V08",
+    "language": "te",
+    "query": "హాస్టల్ ఫీజు రీఫండ్ ఎలా ఇస్తారు?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "refund_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "pro-rata"
+    ]
+   },
+   {
+    "id": "V09",
+    "language": "hi",
+    "query": "बैंक चालान से भुगतान कितने दिन में जमा होता है?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "3 working days"
+    ]
+   },
+   {
+    "id": "V10",
+    "language": "hi",
+    "query": "क्या एक साथ दो छात्रवृत्ति मिल सकती हैं?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "scholarship_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "one scholarship"
+    ]
+   },
+   {
+    "id": "V11",
+    "language": "ta",
+    "query": "சேர்க்கை கட்டணம் திரும்ப கிடைக்குமா?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "refund_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "non-refundable"
+    ]
+   },
+   {
+    "id": "V12",
+    "language": "mixed",
+    "query": "supplementary exam fee kitni lagegi?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "exam_fee_circular_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "1500"
+    ]
+   },
+   {
+    "id": "V13",
+    "language": "mixed",
+    "query": "scholarship last date eppo?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "scholarship_policy_2026-2027.pdf",
+     "academic_calendar_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "31 August 2026"
+    ]
+   },
+   {
+    "id": "V14",
+    "language": "mixed",
+    "query": "fee office enga irukku?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "payment_guidelines_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "Room 102"
+    ]
+   },
+   {
+    "id": "V15",
+    "language": "en",
+    "query": "How much do I still owe for transport?",
+    "expected_source": "records",
+    "relevant_documents": [],
+    "expected_facts": [
+     "12000"
+    ]
+   },
+   {
+    "id": "V16",
+    "language": "ta",
+    "query": "நான் இதுவரை எவ்வளவு கட்டணம் செலுத்தியுள்ளேன்?",
+    "expected_source": "records",
+    "relevant_documents": [],
+    "expected_facts": [
+     "@paid"
+    ]
+   },
+   {
+    "id": "V17",
+    "language": "en",
+    "query": "What is the MBBS course fee?",
+    "expected_source": "not_found",
+    "relevant_documents": [],
+    "expected_facts": []
+   },
+   {
+    "id": "V18",
+    "language": "en",
+    "query": "How much does a meal cost in the canteen?",
+    "expected_source": "not_found",
+    "relevant_documents": [],
+    "expected_facts": []
+   },
+   {
+    "id": "V19",
+    "language": "hi",
+    "query": "यूनिफॉर्म की फीस कितनी है?",
+    "expected_source": "not_found",
+    "relevant_documents": [],
+    "expected_facts": []
+   },
+   {
+    "id": "V20",
+    "language": "mixed",
+    "query": "bus pass refund milega kya?",
+    "expected_source": "documents",
+    "relevant_documents": [
+     "refund_policy_2026-2027.pdf"
+    ],
+    "expected_facts": [
+     "pro-rata"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+# Environment / secrets
+.env
+backend/.env
+*.env
+!.env.example
+!backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environment
+venv/
+.venv/
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Project-local PostgreSQL cluster (never commit database files)
+database/pgdata/
+database/.pg_superuser_pw
+database/.app_pw
+database/backups/
+
+# Uploaded documents, processed files, vector index artifacts
+data/documents/uploads/*
+!data/documents/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/processed/_hf_download.*
+vector_db/faiss_index/*
+!vector_db/faiss_index/.gitkeep
+vector_db/metadata/*
+!vector_db/metadata/.gitkeep
+
+# Demo credentials are generated locally and never committed
+DEMO_CREDENTIALS.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

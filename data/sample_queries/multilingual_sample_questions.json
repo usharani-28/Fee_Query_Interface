@@ -1,0 +1,174 @@
+{
+  "description": "Sample multilingual fee questions for the Education Fee Query Assistant demo.",
+  "note": "Queries are written by the project author (not collected from real users). Personal queries are meant to be asked against a seeded demo student account.",
+  "queries": [
+    {
+      "id": "Q01",
+      "language": "en",
+      "kind": "personal",
+      "expected": "records",
+      "query": "How much fee is pending?"
+    },
+    {
+      "id": "Q02",
+      "language": "en",
+      "kind": "personal",
+      "expected": "records",
+      "query": "What is my total fee and how much has been paid?"
+    },
+    {
+      "id": "Q03",
+      "language": "en",
+      "kind": "personal",
+      "expected": "records",
+      "query": "What is the last date for fee payment?"
+    },
+    {
+      "id": "Q04",
+      "language": "en",
+      "kind": "personal",
+      "expected": "records",
+      "query": "Show my payment history."
+    },
+    {
+      "id": "Q05",
+      "language": "en",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "What is the refund policy if I withdraw before classes start?"
+    },
+    {
+      "id": "Q06",
+      "language": "en",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "What is the late fee per day for delayed payment?"
+    },
+    {
+      "id": "Q07",
+      "language": "en",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "What is the merit scholarship eligibility and waiver?"
+    },
+    {
+      "id": "Q08",
+      "language": "en",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "What is the last date to pay the examination fee for the even semester?"
+    },
+    {
+      "id": "Q09",
+      "language": "te",
+      "kind": "personal",
+      "expected": "records",
+      "query": "నా ఫీజు ఎంత బాకీ ఉంది?"
+    },
+    {
+      "id": "Q10",
+      "language": "te",
+      "kind": "personal",
+      "expected": "records",
+      "query": "హాస్టల్ ఫీజు ఎంత?"
+    },
+    {
+      "id": "Q11",
+      "language": "te",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "రీఫండ్ విధానం ఏమిటి?"
+    },
+    {
+      "id": "Q12",
+      "language": "hi",
+      "kind": "personal",
+      "expected": "records",
+      "query": "मेरी कितनी फीस बाकी है?"
+    },
+    {
+      "id": "Q13",
+      "language": "hi",
+      "kind": "personal",
+      "expected": "records",
+      "query": "ट्यूशन फीस कितनी है?"
+    },
+    {
+      "id": "Q14",
+      "language": "hi",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "छात्रावृत्ति नीति क्या है?"
+    },
+    {
+      "id": "Q15",
+      "language": "ta",
+      "kind": "personal",
+      "expected": "records",
+      "query": "என் கட்டணம் எவ்வளவு நிலுவையில் உள்ளது?"
+    },
+    {
+      "id": "Q16",
+      "language": "ta",
+      "kind": "personal",
+      "expected": "records",
+      "query": "விடுதி கட்டணம் எவ்வளவு?"
+    },
+    {
+      "id": "Q17",
+      "language": "ta",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "திரும்பப் பெறும் கொள்கை என்ன?"
+    },
+    {
+      "id": "Q18",
+      "language": "mixed",
+      "kind": "policy",
+      "expected": "documents",
+      "query": "CSE fee entha?"
+    },
+    {
+      "id": "Q19",
+      "language": "mixed",
+      "kind": "personal",
+      "expected": "records",
+      "query": "Hostel fee details cheppu."
+    },
+    {
+      "id": "Q20",
+      "language": "mixed",
+      "kind": "personal",
+      "expected": "records",
+      "query": "Total fees kitna hai?"
+    },
+    {
+      "id": "Q21",
+      "language": "mixed",
+      "kind": "personal",
+      "expected": "records",
+      "query": "Tuition fee evlo?"
+    },
+    {
+      "id": "Q22",
+      "language": "en",
+      "kind": "missing",
+      "expected": "not_found",
+      "query": "What is the hostel curfew timing?"
+    },
+    {
+      "id": "Q23",
+      "language": "en",
+      "kind": "missing",
+      "expected": "not_found",
+      "query": "Who won the inter-college football tournament in 2025?"
+    },
+    {
+      "id": "Q24",
+      "language": "te",
+      "kind": "missing",
+      "expected": "not_found",
+      "query": "లైబ్రరీలో పుస్తకాలు ఎప్పుడు తీసుకోవాలి?"
+    }
+  ]
+}
